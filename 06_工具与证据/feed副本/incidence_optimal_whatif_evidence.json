@@ -1,0 +1,39 @@
+{
+ "base_best": 1.498,
+ "base_arg": [
+  0.29000000000000004,
+  0.249,
+  0.09386130306021694
+ ],
+ "circle_optimal_best": 1.498,
+ "circle_optimal_arg": [
+  0.29000000000000004,
+  0.249,
+  0.09394919786096267
+ ],
+ "improvement": 0.0,
+ "residual_to_4_3": 0.16466666666666674,
+ "binding_after_circle_optimal": [
+  [
+   1.497462,
+   "(49) n^3 D^-9/2 E^-3"
+  ],
+  [
+   1.497462,
+   "(49) E^2/3+2a n^2 D^-2"
+  ],
+  [
+   1.497462,
+   "(48) E^14/15 n^28/15 D^-2"
+  ],
+  [
+   1.497462,
+   "(47) E^2/3+2a n^2 D^-2"
+  ],
+  [
+   1.497462,
+   "(39) nD^2"
+  ]
+ ],
+ "conclusion": "point-circle conjecture-optimal does not move the exponent"
+}

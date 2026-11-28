@@ -1,0 +1,609 @@
+{
+  "claim": "2-adic parity template + spherical energy -- arithmetic fingerprints",
+  "proved": {
+    "L1": "Q^3 unit-distance graphs are bipartite (odd s: F_2^3 cube template; even s: 2-adic descent); implies T=0",
+    "L2": "A = sum_v m(v)^2 >= 4U^2/r_3(s^2), equality iff m is constant",
+    "template_selftest": {
+      "limit": 60,
+      "counterexamples": [],
+      "proof": "mod-8 square residues {0,1,4}; see module docstring"
+    }
+  },
+  "measured": {
+    "lattice": [
+      {
+        "scale": 3,
+        "side": 8,
+        "n": 512,
+        "u": 3984,
+        "bipartite": true,
+        "parity_weights": [
+          1
+        ],
+        "expected_parity_weight": 1,
+        "template": {
+          "kind": "Q3 template (Hamming distance 1)",
+          "class_sizes": {
+            "000": 64,
+            "001": 64,
+            "010": 64,
+            "011": 64,
+            "100": 64,
+            "101": 64,
+            "110": 64,
+            "111": 64
+          },
+          "bound": 49152,
+          "balanced_max": 24576,
+          "bound_over_n2": "3/16"
+        },
+        "energy": {
+          "u": 3984,
+          "energy": 2138496,
+          "r3": 30,
+          "support": 30,
+          "min_m": 252,
+          "max_m": 320,
+          "cauchy_schwarz_lower_bound": "10581504/5",
+          "A_over_CS": "27845/27556",
+          "A_over_CS_float": 1.0104877340688054,
+          "energy_over_n_7_3": 1.0197143554687491
+        },
+        "u_over_n_4_3": "249/256",
+        "selftest_ok": true,
+        "hash_ok": true,
+        "verified": true,
+        "verification_mode": "verifier",
+        "spec_hash": "8bcb92e6ebe37a27f495dacf9db9ccc2ec9d2a2ce304d433dde7f66124b36cd6"
+      },
+      {
+        "scale": 5,
+        "side": 12,
+        "n": 1728,
+        "u": 13392,
+        "bipartite": true,
+        "parity_weights": [
+          1
+        ],
+        "expected_parity_weight": 1,
+        "template": {
+          "kind": "Q3 template (Hamming distance 1)",
+          "class_sizes": {
+            "000": 216,
+            "001": 216,
+            "010": 216,
+            "011": 216,
+            "100": 216,
+            "101": 216,
+            "110": 216,
+            "111": 216
+          },
+          "bound": 559872,
+          "balanced_max": 279936,
+          "bound_over_n2": "3/16"
+        },
+        "energy": {
+          "u": 13392,
+          "energy": 24012288,
+          "r3": 30,
+          "support": 30,
+          "min_m": 864,
+          "max_m": 1008,
+          "cauchy_schwarz_lower_bound": "119563776/5",
+          "A_over_CS": "965/961",
+          "A_over_CS_float": 1.004162330905307,
+          "energy_over_n_7_3": 0.6701388888888882
+        },
+        "u_over_n_4_3": "31/48",
+        "selftest_ok": true,
+        "hash_ok": true,
+        "verified": true,
+        "verification_mode": "verifier",
+        "spec_hash": "18df1d42fbfa70b0d2c4c61798c9a9d428d0ee5e0340650960774a87f71e8e72"
+      },
+      {
+        "scale": 9,
+        "side": 20,
+        "n": 8000,
+        "u": 180672,
+        "bipartite": true,
+        "parity_weights": [
+          1
+        ],
+        "expected_parity_weight": 1,
+        "template": {
+          "kind": "Q3 template (Hamming distance 1)",
+          "class_sizes": {
+            "000": 1000,
+            "001": 1000,
+            "010": 1000,
+            "011": 1000,
+            "100": 1000,
+            "101": 1000,
+            "110": 1000,
+            "111": 1000
+          },
+          "bound": 12000000,
+          "balanced_max": 6000000,
+          "bound_over_n2": "3/16"
+        },
+        "energy": {
+          "u": 180672,
+          "energy": 1287206784,
+          "r3": 102,
+          "support": 102,
+          "min_m": 3328,
+          "max_m": 4400,
+          "cauchy_schwarz_lower_bound": "21761581056/17",
+          "A_over_CS": "56985717/56670784",
+          "A_over_CS_float": 1.0055572373941395,
+          "energy_over_n_7_3": 1.0056302999999986
+        },
+        "u_over_n_4_3": "2823/2500",
+        "selftest_ok": true,
+        "hash_ok": true,
+        "verified": null,
+        "verification_mode": "convolution",
+        "spec_hash": "8e9aabaecff73e508c66699df2307f8b52d1d5622350aed541e5cc09f344b167"
+      },
+      {
+        "scale": 6,
+        "side": 14,
+        "n": 2744,
+        "u": 19104,
+        "bipartite": true,
+        "parity_weights": [
+          0
+        ],
+        "expected_parity_weight": 0,
+        "template": {
+          "kind": "within parity classes (2-adic descent)",
+          "class_sizes": {
+            "000": 343,
+            "001": 343,
+            "010": 343,
+            "011": 343,
+            "100": 343,
+            "101": 343,
+            "110": 343,
+            "111": 343
+          },
+          "bound": 470596,
+          "balanced_max": 470596,
+          "bound_over_n2": "1/16"
+        },
+        "energy": {
+          "u": 19104,
+          "energy": 49311744,
+          "r3": 30,
+          "support": 30,
+          "min_m": 1200,
+          "max_m": 1568,
+          "cauchy_schwarz_lower_bound": "243308544/5",
+          "A_over_CS": "40130/39601",
+          "A_over_CS_float": 1.0133582485290775,
+          "energy_over_n_7_3": 0.46779342426564197
+        },
+        "u_over_n_4_3": "1194/2401",
+        "selftest_ok": true,
+        "hash_ok": true,
+        "verified": true,
+        "verification_mode": "verifier",
+        "spec_hash": "30caa841da4aa08ac9d245bb7d5ab0567f5495125dbe4eb99abf110e9b5ba887"
+      },
+      {
+        "scale": 10,
+        "side": 22,
+        "n": 10648,
+        "u": 76560,
+        "bipartite": true,
+        "parity_weights": [
+          0
+        ],
+        "expected_parity_weight": 0,
+        "template": {
+          "kind": "within parity classes (2-adic descent)",
+          "class_sizes": {
+            "000": 1331,
+            "001": 1331,
+            "010": 1331,
+            "011": 1331,
+            "100": 1331,
+            "101": 1331,
+            "110": 1331,
+            "111": 1331
+          },
+          "bound": 7086244,
+          "balanced_max": 7086244,
+          "bound_over_n2": "1/16"
+        },
+        "energy": {
+          "u": 76560,
+          "energy": 785241600,
+          "r3": 30,
+          "support": 30,
+          "min_m": 4928,
+          "max_m": 5808,
+          "cauchy_schwarz_lower_bound": "781524480",
+          "A_over_CS": "845/841",
+          "A_over_CS_float": 1.004756242568371,
+          "energy_over_n_7_3": 0.3148071107909913
+        },
+        "u_over_n_4_3": "435/1331",
+        "selftest_ok": true,
+        "hash_ok": true,
+        "verified": null,
+        "verification_mode": "convolution",
+        "spec_hash": "f076be4995e9fe17393d66a60472d881decb9fe1a5d22f414cdfff220a9ca2da"
+      },
+      {
+        "scale": 21,
+        "side": 26,
+        "n": 17576,
+        "u": 374748,
+        "bipartite": true,
+        "parity_weights": [
+          1
+        ],
+        "expected_parity_weight": 1,
+        "template": {
+          "kind": "Q3 template (Hamming distance 1)",
+          "class_sizes": {
+            "000": 2197,
+            "001": 2197,
+            "010": 2197,
+            "011": 2197,
+            "100": 2197,
+            "101": 2197,
+            "110": 2197,
+            "111": 2197
+          },
+          "bound": 57921708,
+          "balanced_max": 28960854,
+          "bound_over_n2": "3/16"
+        },
+        "energy": {
+          "u": 374748,
+          "energy": 2083529568,
+          "r3": 270,
+          "support": 270,
+          "min_m": 2700,
+          "max_m": 3380,
+          "cauchy_schwarz_lower_bound": "31208014112/15",
+          "A_over_CS": "976654485/975250441",
+          "A_over_CS_float": 1.0014396753295085,
+          "energy_over_n_7_3": 0.25940971242396016
+        },
+        "u_over_n_4_3": "93687/114244",
+        "selftest_ok": true,
+        "hash_ok": true,
+        "verified": null,
+        "verification_mode": "convolution",
+        "spec_hash": "2bf8a78f5e9298727215220c1089ace80a33b46635b20fe408e830df76a942fb"
+      }
+    ],
+    "controls": {
+      "rational_shift": {
+        "description": "rational points (x/2,y/2,z/2+1/4) cleared by 4",
+        "scale": 6,
+        "n": 512,
+        "u": 3984,
+        "bipartite": true,
+        "parity_weights": [
+          0
+        ],
+        "energy": {
+          "u": 3984,
+          "energy": 2138496,
+          "r3": 30,
+          "support": 30,
+          "min_m": 252,
+          "max_m": 320,
+          "cauchy_schwarz_lower_bound": "10581504/5",
+          "A_over_CS": "27845/27556",
+          "A_over_CS_float": 1.0104877340688054,
+          "energy_over_n_7_3": 1.0197143554687491
+        }
+      },
+      "real": {
+        "unit_cycle_5": {
+          "name": "regular unit pentagon in R^3",
+          "edges": 5,
+          "triangle_count": 0,
+          "bipartite": false,
+          "note": "T=0 but a 5-cycle: L1 excludes it, T alone does not"
+        },
+        "equilateral_triangle": {
+          "name": "unit equilateral triangle in R^3",
+          "edges": 3,
+          "triangle_count": 1,
+          "note": "T>0: excluded by both L1 and T"
+        },
+        "random_reals": {
+          "name": "400 random points in [0,1]^3",
+          "edges": 0,
+          "triangle_count": 0,
+          "note": "T=0 and trivially bipartite but only O(1) edges: necessity does not imply sufficiency"
+        },
+        "caveat": "float coordinates, illustrative only -- NOT verifier witnesses"
+      }
+    }
+  },
+  "conditional": {
+    "H2": "U >> n^{4/3} + L1 template + A ~ n^{7/3} with near-uniform m(v) => near a rational lattice subset => T1/T2 upper bound n^{4/3} loglog",
+    "status": "OPEN: deriving L1/L2 from the edge count alone is not proved"
+  },
+  "spec_hash_unchanged": "f2e8d8a7639be601d376611e69ec4dcc9eba020765fbe33e5d2560a679c38895",
+  "rows": [
+    {
+      "scale": 3,
+      "side": 8,
+      "n": 512,
+      "u": 3984,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "expected_parity_weight": 1,
+      "template": {
+        "kind": "Q3 template (Hamming distance 1)",
+        "class_sizes": {
+          "000": 64,
+          "001": 64,
+          "010": 64,
+          "011": 64,
+          "100": 64,
+          "101": 64,
+          "110": 64,
+          "111": 64
+        },
+        "bound": 49152,
+        "balanced_max": 24576,
+        "bound_over_n2": "3/16"
+      },
+      "energy": {
+        "u": 3984,
+        "energy": 2138496,
+        "r3": 30,
+        "support": 30,
+        "min_m": 252,
+        "max_m": 320,
+        "cauchy_schwarz_lower_bound": "10581504/5",
+        "A_over_CS": "27845/27556",
+        "A_over_CS_float": 1.0104877340688054,
+        "energy_over_n_7_3": 1.0197143554687491
+      },
+      "u_over_n_4_3": "249/256",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": true,
+      "verification_mode": "verifier",
+      "spec_hash": "8bcb92e6ebe37a27f495dacf9db9ccc2ec9d2a2ce304d433dde7f66124b36cd6"
+    },
+    {
+      "scale": 5,
+      "side": 12,
+      "n": 1728,
+      "u": 13392,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "expected_parity_weight": 1,
+      "template": {
+        "kind": "Q3 template (Hamming distance 1)",
+        "class_sizes": {
+          "000": 216,
+          "001": 216,
+          "010": 216,
+          "011": 216,
+          "100": 216,
+          "101": 216,
+          "110": 216,
+          "111": 216
+        },
+        "bound": 559872,
+        "balanced_max": 279936,
+        "bound_over_n2": "3/16"
+      },
+      "energy": {
+        "u": 13392,
+        "energy": 24012288,
+        "r3": 30,
+        "support": 30,
+        "min_m": 864,
+        "max_m": 1008,
+        "cauchy_schwarz_lower_bound": "119563776/5",
+        "A_over_CS": "965/961",
+        "A_over_CS_float": 1.004162330905307,
+        "energy_over_n_7_3": 0.6701388888888882
+      },
+      "u_over_n_4_3": "31/48",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": true,
+      "verification_mode": "verifier",
+      "spec_hash": "18df1d42fbfa70b0d2c4c61798c9a9d428d0ee5e0340650960774a87f71e8e72"
+    },
+    {
+      "scale": 9,
+      "side": 20,
+      "n": 8000,
+      "u": 180672,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "expected_parity_weight": 1,
+      "template": {
+        "kind": "Q3 template (Hamming distance 1)",
+        "class_sizes": {
+          "000": 1000,
+          "001": 1000,
+          "010": 1000,
+          "011": 1000,
+          "100": 1000,
+          "101": 1000,
+          "110": 1000,
+          "111": 1000
+        },
+        "bound": 12000000,
+        "balanced_max": 6000000,
+        "bound_over_n2": "3/16"
+      },
+      "energy": {
+        "u": 180672,
+        "energy": 1287206784,
+        "r3": 102,
+        "support": 102,
+        "min_m": 3328,
+        "max_m": 4400,
+        "cauchy_schwarz_lower_bound": "21761581056/17",
+        "A_over_CS": "56985717/56670784",
+        "A_over_CS_float": 1.0055572373941395,
+        "energy_over_n_7_3": 1.0056302999999986
+      },
+      "u_over_n_4_3": "2823/2500",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": null,
+      "verification_mode": "convolution",
+      "spec_hash": "8e9aabaecff73e508c66699df2307f8b52d1d5622350aed541e5cc09f344b167"
+    },
+    {
+      "scale": 6,
+      "side": 14,
+      "n": 2744,
+      "u": 19104,
+      "bipartite": true,
+      "parity_weights": [
+        0
+      ],
+      "expected_parity_weight": 0,
+      "template": {
+        "kind": "within parity classes (2-adic descent)",
+        "class_sizes": {
+          "000": 343,
+          "001": 343,
+          "010": 343,
+          "011": 343,
+          "100": 343,
+          "101": 343,
+          "110": 343,
+          "111": 343
+        },
+        "bound": 470596,
+        "balanced_max": 470596,
+        "bound_over_n2": "1/16"
+      },
+      "energy": {
+        "u": 19104,
+        "energy": 49311744,
+        "r3": 30,
+        "support": 30,
+        "min_m": 1200,
+        "max_m": 1568,
+        "cauchy_schwarz_lower_bound": "243308544/5",
+        "A_over_CS": "40130/39601",
+        "A_over_CS_float": 1.0133582485290775,
+        "energy_over_n_7_3": 0.46779342426564197
+      },
+      "u_over_n_4_3": "1194/2401",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": true,
+      "verification_mode": "verifier",
+      "spec_hash": "30caa841da4aa08ac9d245bb7d5ab0567f5495125dbe4eb99abf110e9b5ba887"
+    },
+    {
+      "scale": 10,
+      "side": 22,
+      "n": 10648,
+      "u": 76560,
+      "bipartite": true,
+      "parity_weights": [
+        0
+      ],
+      "expected_parity_weight": 0,
+      "template": {
+        "kind": "within parity classes (2-adic descent)",
+        "class_sizes": {
+          "000": 1331,
+          "001": 1331,
+          "010": 1331,
+          "011": 1331,
+          "100": 1331,
+          "101": 1331,
+          "110": 1331,
+          "111": 1331
+        },
+        "bound": 7086244,
+        "balanced_max": 7086244,
+        "bound_over_n2": "1/16"
+      },
+      "energy": {
+        "u": 76560,
+        "energy": 785241600,
+        "r3": 30,
+        "support": 30,
+        "min_m": 4928,
+        "max_m": 5808,
+        "cauchy_schwarz_lower_bound": "781524480",
+        "A_over_CS": "845/841",
+        "A_over_CS_float": 1.004756242568371,
+        "energy_over_n_7_3": 0.3148071107909913
+      },
+      "u_over_n_4_3": "435/1331",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": null,
+      "verification_mode": "convolution",
+      "spec_hash": "f076be4995e9fe17393d66a60472d881decb9fe1a5d22f414cdfff220a9ca2da"
+    },
+    {
+      "scale": 21,
+      "side": 26,
+      "n": 17576,
+      "u": 374748,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "expected_parity_weight": 1,
+      "template": {
+        "kind": "Q3 template (Hamming distance 1)",
+        "class_sizes": {
+          "000": 2197,
+          "001": 2197,
+          "010": 2197,
+          "011": 2197,
+          "100": 2197,
+          "101": 2197,
+          "110": 2197,
+          "111": 2197
+        },
+        "bound": 57921708,
+        "balanced_max": 28960854,
+        "bound_over_n2": "3/16"
+      },
+      "energy": {
+        "u": 374748,
+        "energy": 2083529568,
+        "r3": 270,
+        "support": 270,
+        "min_m": 2700,
+        "max_m": 3380,
+        "cauchy_schwarz_lower_bound": "31208014112/15",
+        "A_over_CS": "976654485/975250441",
+        "A_over_CS_float": 1.0014396753295085,
+        "energy_over_n_7_3": 0.25940971242396016
+      },
+      "u_over_n_4_3": "93687/114244",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": null,
+      "verification_mode": "convolution",
+      "spec_hash": "2bf8a78f5e9298727215220c1089ace80a33b46635b20fe408e830df76a942fb"
+    }
+  ]
+}

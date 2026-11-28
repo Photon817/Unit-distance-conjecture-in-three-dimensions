@@ -1,0 +1,428 @@
+{
+  "inverse_stability": {
+    "claim": "upper-bound stability / inverse probes: proved certificates, measured rigidity, conditional theorem, open lattice-reduction step",
+    "t1_t2": "PROVED -- see certificate rows",
+    "translate_deficit_lemma": {
+      "theorem": "PROVED -- exact translate-deficit stability in the lattice category",
+      "statement": "For P subset [0,B)^3, Delta(P)=sum_v[w(v)-|P cap (P+v)|] = 2(U(s,B)-E_s(P)) >= 0, so E/U = 1 - Delta/(2U). If Delta=0 and the translate windows cover the box, P is exactly the full box (checked per scale below).",
+      "equality_cases": [
+        {
+          "scale": 3,
+          "side": 8,
+          "union_of_translate_windows_is_box": true,
+          "uncovered_sites": 0,
+          "conclusion": "Delta=0 forces P=full box"
+        },
+        {
+          "scale": 9,
+          "side": 20,
+          "union_of_translate_windows_is_box": true,
+          "uncovered_sites": 0,
+          "conclusion": "Delta=0 forces P=full box"
+        },
+        {
+          "scale": 21,
+          "side": 47,
+          "union_of_translate_windows_is_box": true,
+          "uncovered_sites": 0,
+          "conclusion": "Delta=0 forces P=full box"
+        }
+      ]
+    },
+    "m1_compression": {
+      "theorem": "MEASURED -- D_s is not a down-set; coordinate compression is NOT monotone for s>=3, so a naive shifting proof of the shape inverse fails. For s=1 (grid graph) shifting survives; the obstruction is arithmetic, not geometric.",
+      "trials": 72,
+      "decreases": 47,
+      "decreases_per_scale": {
+        "3": 0,
+        "9": 24,
+        "21": 23
+      },
+      "s1_grid_decreases": 0,
+      "s1_grid_trials": 24,
+      "min_delta": -48,
+      "max_delta": 57,
+      "explicit_counterexample": {
+        "scale": 3,
+        "before_u": 2,
+        "after_u": 0,
+        "before": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            6,
+            0,
+            0
+          ]
+        ],
+        "after": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "note": "axis compression destroys two length-3 edges"
+      },
+      "examples": [
+        {
+          "scale": 9,
+          "side": 12,
+          "n": 90,
+          "seed": 7900,
+          "u_before": 66,
+          "u_after": 18,
+          "delta": -48,
+          "monotone": false,
+          "fixed_point": false
+        },
+        {
+          "scale": 9,
+          "side": 12,
+          "n": 90,
+          "seed": 7901,
+          "u_before": 53,
+          "u_after": 17,
+          "delta": -36,
+          "monotone": false,
+          "fixed_point": false
+        },
+        {
+          "scale": 9,
+          "side": 12,
+          "n": 90,
+          "seed": 7902,
+          "u_before": 35,
+          "u_after": 15,
+          "delta": -20,
+          "monotone": false,
+          "fixed_point": false
+        },
+        {
+          "scale": 9,
+          "side": 12,
+          "n": 90,
+          "seed": 7903,
+          "u_before": 42,
+          "u_after": 22,
+          "delta": -20,
+          "monotone": false,
+          "fixed_point": false
+        },
+        {
+          "scale": 9,
+          "side": 12,
+          "n": 90,
+          "seed": 7904,
+          "u_before": 42,
+          "u_after": 23,
+          "delta": -19,
+          "monotone": false,
+          "fixed_point": false
+        }
+      ]
+    },
+    "m2_stability": {
+      "scale": 3,
+      "side": 8,
+      "n": 512,
+      "u0": 3984,
+      "box_bound_U": 3984,
+      "baseline_inverse_gap": "1 (tight extremizer)",
+      "theorem": "MEASURED -- finite witness, not an asymptotic statement",
+      "note": "delete-top-degree removes the most connected sites; the gap to delete-random measures degree heterogeneity",
+      "rows": [
+        {
+          "mode": "delete-random",
+          "delta": 0.02,
+          "trials": 3,
+          "u0": 3984,
+          "bound": 3984,
+          "n": 512,
+          "removing": 10,
+          "mean_E_over_E0": "3823/3984",
+          "mean_inverse_gap": "15206928/14592319",
+          "mean_E_over_E0_float": 0.9595883534136547,
+          "mean_inverse_gap_float": 1.0421186653060421,
+          "mean_deficit": 322,
+          "deficit_identity_checked": true,
+          "random_deletion_baseline": 0.9603999999999999
+        },
+        {
+          "mode": "delete-random",
+          "delta": 0.05,
+          "trials": 3,
+          "u0": 3984,
+          "bound": 3984,
+          "n": 512,
+          "removing": 25,
+          "mean_E_over_E0": "10831/11952",
+          "mean_inverse_gap": "51927295312/47052969785",
+          "mean_E_over_E0_float": 0.9062081659973227,
+          "mean_inverse_gap_float": 1.1035923035096902,
+          "mean_deficit": 747,
+          "deficit_identity_checked": true,
+          "random_deletion_baseline": 0.9025
+        },
+        {
+          "mode": "delete-random",
+          "delta": 0.1,
+          "trials": 3,
+          "u0": 3984,
+          "bound": 3984,
+          "n": 512,
+          "removing": 51,
+          "mean_E_over_E0": "1621/1992",
+          "mean_inverse_gap": "252251704/205268115",
+          "mean_E_over_E0_float": 0.8137550200803213,
+          "mean_inverse_gap_float": 1.228888880282259,
+          "mean_deficit": 1484,
+          "deficit_identity_checked": true,
+          "random_deletion_baseline": 0.81
+        },
+        {
+          "mode": "delete-random",
+          "delta": 0.2,
+          "trials": 3,
+          "u0": 3984,
+          "bound": 3984,
+          "n": 512,
+          "removing": 102,
+          "mean_E_over_E0": "851/1328",
+          "mean_inverse_gap": "811350149/519774237",
+          "mean_E_over_E0_float": 0.6408132530120482,
+          "mean_inverse_gap_float": 1.5609664566733807,
+          "mean_deficit": 2862,
+          "deficit_identity_checked": true,
+          "random_deletion_baseline": 0.6400000000000001
+        },
+        {
+          "mode": "delete-top-degree",
+          "delta": 0.02,
+          "trials": 3,
+          "u0": 3984,
+          "bound": 3984,
+          "n": 512,
+          "removing": 10,
+          "mean_E_over_E0": "1843/1992",
+          "mean_inverse_gap": "1992/1843",
+          "mean_E_over_E0_float": 0.9252008032128514,
+          "mean_inverse_gap_float": 1.0808464460119371,
+          "mean_deficit": 596,
+          "deficit_identity_checked": true,
+          "random_deletion_baseline": 0.9603999999999999
+        },
+        {
+          "mode": "delete-top-degree",
+          "delta": 0.05,
+          "trials": 3,
+          "u0": 3984,
+          "bound": 3984,
+          "n": 512,
+          "removing": 25,
+          "mean_E_over_E0": "1633/1992",
+          "mean_inverse_gap": "1992/1633",
+          "mean_E_over_E0_float": 0.8197791164658634,
+          "mean_inverse_gap_float": 1.2198407838334353,
+          "mean_deficit": 1436,
+          "deficit_identity_checked": true,
+          "random_deletion_baseline": 0.9025
+        },
+        {
+          "mode": "delete-top-degree",
+          "delta": 0.1,
+          "trials": 3,
+          "u0": 3984,
+          "bound": 3984,
+          "n": 512,
+          "removing": 51,
+          "mean_E_over_E0": "881/1328",
+          "mean_inverse_gap": "1328/881",
+          "mean_E_over_E0_float": 0.6634036144578314,
+          "mean_inverse_gap_float": 1.507377979568672,
+          "mean_deficit": 2682,
+          "deficit_identity_checked": true,
+          "random_deletion_baseline": 0.81
+        },
+        {
+          "mode": "delete-top-degree",
+          "delta": 0.2,
+          "trials": 3,
+          "u0": 3984,
+          "bound": 3984,
+          "n": 512,
+          "removing": 102,
+          "mean_E_over_E0": "305/664",
+          "mean_inverse_gap": "664/305",
+          "mean_E_over_E0_float": 0.45933734939759036,
+          "mean_inverse_gap_float": 2.177049180327869,
+          "mean_deficit": 4308,
+          "deficit_identity_checked": true,
+          "random_deletion_baseline": 0.6400000000000001
+        }
+      ]
+    },
+    "m3_controls": [
+      {
+        "kind": "random-subset-of-box",
+        "scale": 3,
+        "side": 16,
+        "n": 512,
+        "u": 690,
+        "seed": 9100,
+        "E_over_box_bound": "5/328"
+      },
+      {
+        "kind": "random-subset-of-box",
+        "scale": 3,
+        "side": 16,
+        "n": 512,
+        "u": 666,
+        "seed": 9101,
+        "E_over_box_bound": "111/7544"
+      },
+      {
+        "kind": "random-subset-of-box",
+        "scale": 3,
+        "side": 16,
+        "n": 512,
+        "u": 718,
+        "seed": 9102,
+        "E_over_box_bound": "359/22632"
+      },
+      {
+        "kind": "random-subset-of-box",
+        "scale": 3,
+        "side": 16,
+        "n": 512,
+        "u": 762,
+        "seed": 9103,
+        "E_over_box_bound": "127/7544"
+      },
+      {
+        "kind": "random-subset-of-box",
+        "scale": 3,
+        "side": 16,
+        "n": 512,
+        "u": 614,
+        "seed": 9104,
+        "E_over_box_bound": "307/22632"
+      }
+    ],
+    "additive_energy": [
+      {
+        "kind": "random-subset",
+        "n": 250,
+        "additive_energy": 2266538,
+        "u": 888
+      },
+      {
+        "kind": "full-small-box",
+        "n": 512,
+        "additive_energy": 40707584,
+        "u": 3984
+      }
+    ],
+    "conditional": {
+      "theorem": "CONDITIONAL -- T1 + class-number bound, assuming diameter O(n^(1/3))",
+      "statement": "E <= (n/2) * max_{t<=S} r3(t^2) ; if S <= K n^(1/3) then E <= (K/2) * max_g * n^(4/3) (up to the loglog factor in max_g)",
+      "max_g_measured_at_k24": 28.36102209497426,
+      "note": "3e^gamma = 5.347... is the measured limiting constant of max_g / loglog(s^2); the rigorous constant comes from class-number bounds in the literature and is not asserted here.",
+      "open_step": "H: arbitrary R^3 sets reduce to a scaled lattice. NOT PROVED here."
+    },
+    "hypothesis": "H -- near-extremal R^3 sets are lattice-like; open"
+  },
+  "claim": "upper-bound certificates -- E <= (n/2) max r3(t^2) and E <= (1/2) sum_{v in D_s} prod(B-|v_i|)",
+  "selftest": [
+    {
+      "scale": 3,
+      "selftest": true,
+      "hash_ok": true
+    },
+    {
+      "scale": 9,
+      "selftest": true,
+      "hash_ok": true
+    },
+    {
+      "scale": 21,
+      "selftest": true,
+      "hash_ok": true
+    }
+  ],
+  "rows": [
+    {
+      "theorem": "PROVED -- T1/T2 exact integer certificates",
+      "scale": 3,
+      "side": 8,
+      "n": 512,
+      "r3_s2": 30,
+      "u_box": 3984,
+      "u_degree_bound": 7665,
+      "tightness_vs_degree": "1328/2555",
+      "u_over_n_4_3": "249/256",
+      "u3_over_n4": "15438249/16777216",
+      "integer_exponent_bracket": 1,
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": true,
+      "verification_mode": "verifier",
+      "spec_hash": "8bcb92e6ebe37a27f495dacf9db9ccc2ec9d2a2ce304d433dde7f66124b36cd6"
+    },
+    {
+      "theorem": "PROVED -- T1/T2 exact integer certificates",
+      "scale": 9,
+      "side": 20,
+      "n": 8000,
+      "r3_s2": 102,
+      "u_box": 180672,
+      "u_degree_bound": 407949,
+      "tightness_vs_degree": "60224/135983",
+      "u_over_n_4_3": "2823/2500",
+      "u3_over_n4": "22497415767/15625000000",
+      "integer_exponent_bracket": 1,
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": null,
+      "verification_mode": "convolution",
+      "spec_hash": "8e9aabaecff73e508c66699df2307f8b52d1d5622350aed541e5cc09f344b167"
+    },
+    {
+      "theorem": "PROVED -- T1/T2 exact integer certificates",
+      "scale": 21,
+      "side": 47,
+      "n": 103823,
+      "r3_s2": 270,
+      "u_box": 6208926,
+      "u_degree_bound": 14015970,
+      "tightness_vs_degree": "1034821/2335995",
+      "u_over_n_4_3": "6208926/4879681",
+      "u3_over_n4": "239358828957819046776/116191483108948578241",
+      "integer_exponent_bracket": 1,
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": null,
+      "verification_mode": "convolution",
+      "spec_hash": "2bf8a78f5e9298727215220c1089ace80a33b46635b20fe408e830df76a942fb"
+    }
+  ],
+  "spec_hash_unchanged": "f2e8d8a7639be601d376611e69ec4dcc9eba020765fbe33e5d2560a679c38895"
+}

@@ -1,0 +1,1269 @@
+{
+ "scope": "L1/L2 exact integer diagnostics; not an L0 upper bound",
+ "critical_cap_estimate": "OPEN epsilon-form: for every eps>0, max_cap <= C_eps*(n^(1+eps) + n^(3/2)*theta^3)",
+ "literal_linear_cap_estimate": "REFUTED: two-plane family has cap/(n+n^(3/2)*theta^3) -> r_2(M)/4 at theta=n^(-1/6)",
+ "conditional_exponent": "cap averaging + theta=n^(-1/6) gives U<=n^(4/3+eps)",
+ "two_plane_asymptotic": "k=B, fixed M: n=2B^2, U/n->r_2(M)/2, containing angle<=sqrt(M)/B; r_2(1105)=32, r_2(32045)=64",
+ "small_box_check": {
+  "B": 4,
+  "N": 3,
+  "U": 108,
+  "ok": true
+ },
+ "small_box_checks": 165,
+ "two_plane_check": {
+  "B": 8,
+  "M": 2,
+  "k": 2,
+  "N": 6,
+  "U": 196,
+  "ok": true
+ },
+ "star_check": {
+  "N": 1011,
+  "n": 289,
+  "U": 288,
+  "ok": true
+ },
+ "random_check": {
+  "n": 500,
+  "N": 1,
+  "U": 0,
+  "ok": true
+ },
+ "cap_search": "lower bound over data centres, coordinate poles, weighted centroid and Fibonacci mesh; not certified global max",
+ "results": [
+  {
+   "name": "box_B8_N59",
+   "n": 512,
+   "note": "full integer box; all directions have multiplicity Theta(n)",
+   "stats": {
+    "U": 1380,
+    "D": 36,
+    "Q": 53700,
+    "D_eff": 35.46368715083799,
+    "max_r": 45,
+    "mean_r": 38.333333333333336
+   },
+   "caps": [
+    {
+     "config": "box_B8_N59",
+     "n": 512,
+     "theta": 0.0625,
+     "max_cap_mass": 45,
+     "cap_share": 0.03260869565217391,
+     "max_cap_over_n": 0.087890625,
+     "critical_proxy": 514.8284271247462,
+     "mass_over_proxy": 0.08740776077832278,
+     "cap_centre": [
+      3,
+      -5,
+      -5
+     ]
+    },
+    {
+     "config": "box_B8_N59",
+     "n": 512,
+     "theta": 0.125,
+     "max_cap_mass": 45,
+     "cap_share": 0.03260869565217391,
+     "max_cap_over_n": 0.087890625,
+     "critical_proxy": 534.6274169979695,
+     "mass_over_proxy": 0.0841707674714537,
+     "cap_centre": [
+      3,
+      -5,
+      -5
+     ]
+    },
+    {
+     "config": "box_B8_N59",
+     "n": 512,
+     "theta": 0.25,
+     "max_cap_mass": 90,
+     "cap_share": 0.06521739130434782,
+     "max_cap_over_n": 0.17578125,
+     "critical_proxy": 693.0193359837562,
+     "mass_over_proxy": 0.12986650635402983,
+     "cap_centre": [
+      -0.5272549144912225,
+      0.5699471131096954,
+      0.6302083333333333
+     ]
+    },
+    {
+     "config": "box_B8_N59",
+     "n": 512,
+     "theta": 0.353553390593,
+     "max_cap_mass": 160,
+     "cap_share": 0.11594202898550725,
+     "max_cap_over_n": 0.3125,
+     "critical_proxy": 1023.9999999988107,
+     "mass_over_proxy": 0.15625000000018147,
+     "cap_centre": [
+      0.42861900302877753,
+      0.36124054952014567,
+      0.828125
+     ]
+    },
+    {
+     "config": "box_B8_N59",
+     "n": 512,
+     "theta": 0.5,
+     "max_cap_mass": 280,
+     "cap_share": 0.2028985507246377,
+     "max_cap_over_n": 0.546875,
+     "critical_proxy": 1960.1546878700494,
+     "mass_over_proxy": 0.14284586912079608,
+     "cap_centre": [
+      0.9972079156586499,
+      -0.031495309888190604,
+      0.06770833333333337
+     ]
+    },
+    {
+     "config": "box_B8_N59",
+     "n": 512,
+     "theta": 1.0,
+     "max_cap_mass": 715,
+     "cap_share": 0.5181159420289855,
+     "max_cap_over_n": 1.396484375,
+     "critical_proxy": 12097.237502960395,
+     "mass_over_proxy": 0.05910440295356916,
+     "cap_centre": [
+      -0.30393277659346274,
+      0.43231309901051707,
+      0.8489583333333334
+     ]
+    },
+    {
+     "config": "box_B8_N59",
+     "n": 512,
+     "theta": 3.14159265359,
+     "max_cap_mass": 1380,
+     "cap_share": 1.0,
+     "max_cap_over_n": 2.6953125,
+     "critical_proxy": 359727.0794238468,
+     "mass_over_proxy": 0.0038362416368827807,
+     "cap_centre": [
+      1,
+      -7,
+      -3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "box_B12_N131",
+   "n": 1728,
+   "note": "full integer box; all directions have multiplicity Theta(n)",
+   "stats": {
+    "U": 8100,
+    "D": 60,
+    "Q": 1147932,
+    "D_eff": 57.15495342929721,
+    "max_r": 165,
+    "mean_r": 135.0
+   },
+   "caps": [
+    {
+     "config": "box_B12_N131",
+     "n": 1728,
+     "theta": 0.0625,
+     "max_cap_mass": 165,
+     "cap_share": 0.020370370370370372,
+     "max_cap_over_n": 0.0954861111111111,
+     "critical_proxy": 1745.5370144266349,
+     "mass_over_proxy": 0.09452678381283044,
+     "cap_centre": [
+      1,
+      -9,
+      -7
+     ]
+    },
+    {
+     "config": "box_B12_N131",
+     "n": 1728,
+     "theta": 0.125,
+     "max_cap_mass": 330,
+     "cap_share": 0.040740740740740744,
+     "max_cap_over_n": 0.1909722222222222,
+     "critical_proxy": 1868.296115413079,
+     "mass_over_proxy": 0.17663152927288361,
+     "cap_centre": [
+      -0.5751412069703863,
+      0.02378389459002746,
+      0.8177083333333334
+     ]
+    },
+    {
+     "config": "box_B12_N131",
+     "n": 1728,
+     "theta": 0.25,
+     "max_cap_mass": 660,
+     "cap_share": 0.08148148148148149,
+     "max_cap_over_n": 0.3819444444444444,
+     "critical_proxy": 2850.3689233046325,
+     "mass_over_proxy": 0.23154897410080366,
+     "cap_centre": [
+      -0.7145021609089798,
+      0.6972835341430011,
+      0.05729166666666663
+     ]
+    },
+    {
+     "config": "box_B12_N131",
+     "n": 1728,
+     "theta": 0.288675134595,
+     "max_cap_mass": 792,
+     "cap_share": 0.09777777777777778,
+     "max_cap_over_n": 0.4583333333333333,
+     "critical_proxy": 3456.0000000033606,
+     "mass_over_proxy": 0.22916666666644384,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "box_B12_N131",
+     "n": 1728,
+     "theta": 0.5,
+     "max_cap_mass": 1350,
+     "cap_share": 0.16666666666666666,
+     "max_cap_over_n": 0.78125,
+     "critical_proxy": 10706.95138643706,
+     "mass_over_proxy": 0.12608631077844445,
+     "cap_centre": [
+      0.03267738729251175,
+      0.8960700418811899,
+      0.44270833333333337
+     ]
+    },
+    {
+     "config": "box_B12_N131",
+     "n": 1728,
+     "theta": 1.0,
+     "max_cap_mass": 4329,
+     "cap_share": 0.5344444444444445,
+     "max_cap_over_n": 2.5052083333333335,
+     "critical_proxy": 73559.61109149648,
+     "mass_over_proxy": 0.05885022957252195,
+     "cap_centre": [
+      0.9495661756843634,
+      0.31317716610757684,
+      -0.015625
+     ]
+    },
+    {
+     "config": "box_B12_N131",
+     "n": 1728,
+     "theta": 3.14159265359,
+     "max_cap_mass": 8100,
+     "cap_share": 1.0,
+     "max_cap_over_n": 4.6875,
+     "critical_proxy": 2228958.807895073,
+     "mass_over_proxy": 0.0036339837108292144,
+     "cap_centre": [
+      1,
+      -11,
+      -3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "box_B16_N251",
+   "n": 4096,
+   "note": "full integer box; all directions have multiplicity Theta(n)",
+   "stats": {
+    "U": 22980,
+    "D": 84,
+    "Q": 6683700,
+    "D_eff": 79.01018896718884,
+    "max_r": 325,
+    "mean_r": 273.57142857142856
+   },
+   "caps": [
+    {
+     "config": "box_B16_N251",
+     "n": 4096,
+     "theta": 0.0625,
+     "max_cap_mass": 325,
+     "cap_share": 0.014142732811140122,
+     "max_cap_over_n": 0.079345703125,
+     "critical_proxy": 4160.0,
+     "mass_over_proxy": 0.078125,
+     "cap_centre": [
+      3,
+      -11,
+      -11
+     ]
+    },
+    {
+     "config": "box_B16_N251",
+     "n": 4096,
+     "theta": 0.125,
+     "max_cap_mass": 640,
+     "cap_share": 0.0278503046127067,
+     "max_cap_over_n": 0.15625,
+     "critical_proxy": 4608.0,
+     "mass_over_proxy": 0.1388888888888889,
+     "cap_centre": [
+      -0.08185007680465874,
+      -0.745502138287316,
+      -0.6614583333333333
+     ]
+    },
+    {
+     "config": "box_B16_N251",
+     "n": 4096,
+     "theta": 0.25,
+     "max_cap_mass": 1910,
+     "cap_share": 0.08311575282854657,
+     "max_cap_over_n": 0.46630859375,
+     "critical_proxy": 8192.0,
+     "mass_over_proxy": 0.233154296875,
+     "cap_centre": [
+      -0.7145021609089798,
+      0.6972835341430011,
+      0.05729166666666663
+     ]
+    },
+    {
+     "config": "box_B16_N251",
+     "n": 4096,
+     "theta": 0.5,
+     "max_cap_mass": 3965,
+     "cap_share": 0.17254134029590948,
+     "max_cap_over_n": 0.968017578125,
+     "critical_proxy": 36864.0,
+     "mass_over_proxy": 0.10755750868055555,
+     "cap_centre": [
+      -0.6260127201550318,
+      0.7210917476847852,
+      -0.296875
+     ]
+    },
+    {
+     "config": "box_B16_N251",
+     "n": 4096,
+     "theta": 1.0,
+     "max_cap_mass": 14000,
+     "cap_share": 0.6092254134029591,
+     "max_cap_over_n": 3.41796875,
+     "critical_proxy": 266240.0,
+     "mass_over_proxy": 0.052584134615384616,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "box_B16_N251",
+     "n": 4096,
+     "theta": 3.14159265359,
+     "max_cap_mass": 22980,
+     "cap_share": 1.0,
+     "max_cap_over_n": 5.6103515625,
+     "critical_proxy": 8132205.394082122,
+     "mass_over_proxy": 0.0028258017212308426,
+     "cap_centre": [
+      1,
+      -15,
+      -5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "star_N1011",
+   "n": 289,
+   "note": "odd-N star; hub degree r_3(N), U=Theta(n)",
+   "stats": {
+    "U": 288,
+    "D": 144,
+    "Q": 576,
+    "D_eff": 144.0,
+    "max_r": 2,
+    "mean_r": 2.0
+   },
+   "caps": [
+    {
+     "config": "star_N1011",
+     "n": 289,
+     "theta": 0.0625,
+     "max_cap_mass": 4,
+     "cap_share": 0.013888888888888888,
+     "max_cap_over_n": 0.01384083044982699,
+     "critical_proxy": 290.199462890625,
+     "mass_over_proxy": 0.01378362303002464,
+     "cap_centre": [
+      0.01982177853490632,
+      -0.2258589427635501,
+      0.9739583333333334
+     ]
+    },
+    {
+     "config": "star_N1011",
+     "n": 289,
+     "theta": 0.125,
+     "max_cap_mass": 8,
+     "cap_share": 0.027777777777777776,
+     "max_cap_over_n": 0.02768166089965398,
+     "critical_proxy": 298.595703125,
+     "mass_over_proxy": 0.026792080114598937,
+     "cap_centre": [
+      0.9495661756843634,
+      0.31317716610757684,
+      -0.015625
+     ]
+    },
+    {
+     "config": "star_N1011",
+     "n": 289,
+     "theta": 0.25,
+     "max_cap_mass": 24,
+     "cap_share": 0.08333333333333333,
+     "max_cap_over_n": 0.08304498269896193,
+     "critical_proxy": 365.765625,
+     "mass_over_proxy": 0.0656157887991798,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "star_N1011",
+     "n": 289,
+     "theta": 0.388911118733,
+     "max_cap_mass": 38,
+     "cap_share": 0.13194444444444445,
+     "max_cap_over_n": 0.1314878892733564,
+     "critical_proxy": 578.0000000004006,
+     "mass_over_proxy": 0.06574394463663263,
+     "cap_centre": [
+      -0.9913602768234192,
+      0.07240104219963782,
+      -0.109375
+     ]
+    },
+    {
+     "config": "star_N1011",
+     "n": 289,
+     "theta": 0.5,
+     "max_cap_mass": 56,
+     "cap_share": 0.19444444444444445,
+     "max_cap_over_n": 0.19377162629757785,
+     "critical_proxy": 903.125,
+     "mass_over_proxy": 0.06200692041522491,
+     "cap_centre": [
+      0.9972079156586499,
+      -0.031495309888190604,
+      0.06770833333333337
+     ]
+    },
+    {
+     "config": "star_N1011",
+     "n": 289,
+     "theta": 1.0,
+     "max_cap_mass": 142,
+     "cap_share": 0.4930555555555556,
+     "max_cap_over_n": 0.4913494809688581,
+     "critical_proxy": 5202.0,
+     "mass_over_proxy": 0.027297193387158785,
+     "cap_centre": [
+      0.7178635706957983,
+      0.5099366550188047,
+      0.47395833333333337
+     ]
+    },
+    {
+     "config": "star_N1011",
+     "n": 289,
+     "theta": 3.14159265359,
+     "max_cap_mass": 288,
+     "cap_share": 1.0,
+     "max_cap_over_n": 0.9965397923875432,
+     "critical_proxy": 152622.8373303431,
+     "mass_over_proxy": 0.001887004625504642,
+     "cap_centre": [
+      1,
+      -31,
+      -7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "two_plane_B20_M65_k50",
+   "n": 800,
+   "note": "two planar grid copies; all cross directions in cap angle 0.159869",
+   "stats": {
+    "U": 3488,
+    "D": 16,
+    "Q": 761984,
+    "D_eff": 15.966403494036621,
+    "max_r": 228,
+    "mean_r": 218.0
+   },
+   "caps": [
+    {
+     "config": "two_plane_B20_M65_k50",
+     "n": 800,
+     "theta": 0.0625,
+     "max_cap_mass": 664,
+     "cap_share": 0.19036697247706422,
+     "max_cap_over_n": 0.83,
+     "critical_proxy": 805.5242717280199,
+     "mass_over_proxy": 0.8243078741445985,
+     "cap_centre": [
+      8,
+      1,
+      -50
+     ]
+    },
+    {
+     "config": "two_plane_B20_M65_k50",
+     "n": 800,
+     "theta": 0.125,
+     "max_cap_mass": 1080,
+     "cap_share": 0.30963302752293576,
+     "max_cap_over_n": 1.35,
+     "critical_proxy": 844.1941738241592,
+     "mass_over_proxy": 1.2793265263933908,
+     "cap_centre": [
+      0.0979721594564074,
+      -0.02812464936676796,
+      -0.9947916666666667
+     ]
+    },
+    {
+     "config": "two_plane_B20_M65_k50",
+     "n": 800,
+     "theta": 0.159869100614,
+     "max_cap_mass": 3488,
+     "cap_share": 1.0,
+     "max_cap_over_n": 4.36,
+     "critical_proxy": 892.4546110037313,
+     "mass_over_proxy": 3.908322010995153,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B20_M65_k50",
+     "n": 800,
+     "theta": 0.25,
+     "max_cap_mass": 3488,
+     "cap_share": 1.0,
+     "max_cap_over_n": 4.36,
+     "critical_proxy": 1153.553390593274,
+     "mass_over_proxy": 3.0237005312828367,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B20_M65_k50",
+     "n": 800,
+     "theta": 0.328209893973,
+     "max_cap_mass": 3488,
+     "cap_share": 1.0,
+     "max_cap_over_n": 4.36,
+     "critical_proxy": 1600.0000000019352,
+     "mass_over_proxy": 2.179999999997363,
+     "cap_centre": [
+      8,
+      1,
+      -50
+     ]
+    },
+    {
+     "config": "two_plane_B20_M65_k50",
+     "n": 800,
+     "theta": 0.5,
+     "max_cap_mass": 3488,
+     "cap_share": 1.0,
+     "max_cap_over_n": 4.36,
+     "critical_proxy": 3628.42712474619,
+     "mass_over_proxy": 0.9612980721623249,
+     "cap_centre": [
+      8,
+      1,
+      -50
+     ]
+    },
+    {
+     "config": "two_plane_B20_M65_k50",
+     "n": 800,
+     "theta": 1.0,
+     "max_cap_mass": 3488,
+     "cap_share": 1.0,
+     "max_cap_over_n": 4.36,
+     "critical_proxy": 23427.41699796952,
+     "mass_over_proxy": 0.1488853850299548,
+     "cap_centre": [
+      8,
+      1,
+      -50
+     ]
+    },
+    {
+     "config": "two_plane_B20_M65_k50",
+     "n": 800,
+     "theta": 3.14159265359,
+     "max_cap_mass": 3488,
+     "cap_share": 1.0,
+     "max_cap_over_n": 4.36,
+     "critical_proxy": 702391.9519997007,
+     "mass_over_proxy": 0.004965888333529035,
+     "cap_centre": [
+      8,
+      1,
+      -50
+     ]
+    }
+   ]
+  },
+  {
+   "name": "two_plane_B30_M1105_k100",
+   "n": 1800,
+   "note": "two planar grid copies; all cross directions in cap angle 0.320924",
+   "stats": {
+    "U": 336,
+    "D": 8,
+    "Q": 14112,
+    "D_eff": 8.0,
+    "max_r": 42,
+    "mean_r": 42.0
+   },
+   "caps": [
+    {
+     "config": "two_plane_B30_M1105_k100",
+     "n": 1800,
+     "theta": 0.0625,
+     "max_cap_mass": 84,
+     "cap_share": 0.25,
+     "max_cap_over_n": 0.04666666666666667,
+     "critical_proxy": 1818.644417082067,
+     "mass_over_proxy": 0.04618824835190939,
+     "cap_centre": [
+      24,
+      23,
+      -100
+     ]
+    },
+    {
+     "config": "two_plane_B30_M1105_k100",
+     "n": 1800,
+     "theta": 0.125,
+     "max_cap_mass": 84,
+     "cap_share": 0.25,
+     "max_cap_over_n": 0.04666666666666667,
+     "critical_proxy": 1949.1553366565374,
+     "mass_over_proxy": 0.04309559039254844,
+     "cap_centre": [
+      24,
+      23,
+      -100
+     ]
+    },
+    {
+     "config": "two_plane_B30_M1105_k100",
+     "n": 1800,
+     "theta": 0.25,
+     "max_cap_mass": 168,
+     "cap_share": 0.5,
+     "max_cap_over_n": 0.09333333333333334,
+     "critical_proxy": 2993.242693252299,
+     "mass_over_proxy": 0.05612642114811616,
+     "cap_centre": [
+      0.01982177853490632,
+      -0.2258589427635501,
+      0.9739583333333334
+     ]
+    },
+    {
+     "config": "two_plane_B30_M1105_k100",
+     "n": 1800,
+     "theta": 0.286717751708,
+     "max_cap_mass": 168,
+     "cap_share": 0.5,
+     "max_cap_over_n": 0.09333333333333334,
+     "critical_proxy": 3600.000000004642,
+     "mass_over_proxy": 0.046666666666606495,
+     "cap_centre": [
+      0.10192909266031745,
+      0.0,
+      0.9947916666666666
+     ]
+    },
+    {
+     "config": "two_plane_B30_M1105_k100",
+     "n": 1800,
+     "theta": 0.320924189837,
+     "max_cap_mass": 336,
+     "cap_share": 1.0,
+     "max_cap_over_n": 0.18666666666666668,
+     "critical_proxy": 4324.155570867837,
+     "mass_over_proxy": 0.0777030323015336,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B30_M1105_k100",
+     "n": 1800,
+     "theta": 0.5,
+     "max_cap_mass": 336,
+     "cap_share": 1.0,
+     "max_cap_over_n": 0.18666666666666668,
+     "critical_proxy": 11345.941546018392,
+     "mass_over_proxy": 0.029614113437585247,
+     "cap_centre": [
+      0.10192909266031745,
+      0.0,
+      0.9947916666666666
+     ]
+    },
+    {
+     "config": "two_plane_B30_M1105_k100",
+     "n": 1800,
+     "theta": 1.0,
+     "max_cap_mass": 336,
+     "cap_share": 1.0,
+     "max_cap_over_n": 0.18666666666666668,
+     "critical_proxy": 78167.53236814713,
+     "mass_over_proxy": 0.0042984598569331105,
+     "cap_centre": [
+      24,
+      23,
+      -100
+     ]
+    },
+    {
+     "config": "two_plane_B30_M1105_k100",
+     "n": 1800,
+     "theta": 3.14159265359,
+     "max_cap_mass": 336,
+     "cap_share": 1.0,
+     "max_cap_over_n": 0.18666666666666668,
+     "critical_proxy": 2369672.83799899,
+     "mass_over_proxy": 0.00014179172525930907,
+     "cap_centre": [
+      24,
+      23,
+      -100
+     ]
+    }
+   ]
+  },
+  {
+   "name": "two_plane_B40_M1105_k200",
+   "n": 3200,
+   "note": "two planar grid copies; all cross directions in cap angle 0.164702",
+   "stats": {
+    "U": 8192,
+    "D": 32,
+    "Q": 2099968,
+    "D_eff": 31.957088869925638,
+    "max_r": 272,
+    "mean_r": 256.0
+   },
+   "caps": [
+    {
+     "config": "two_plane_B40_M1105_k200",
+     "n": 3200,
+     "theta": 0.0625,
+     "max_cap_mass": 1296,
+     "cap_share": 0.158203125,
+     "max_cap_over_n": 0.405,
+     "critical_proxy": 3244.1941738241594,
+     "mass_over_proxy": 0.399482870186008,
+     "cap_centre": [
+      -0.15761837944420212,
+      -0.07850035564494925,
+      -0.984375
+     ]
+    },
+    {
+     "config": "two_plane_B40_M1105_k200",
+     "n": 3200,
+     "theta": 0.125,
+     "max_cap_mass": 2592,
+     "cap_share": 0.31640625,
+     "max_cap_over_n": 0.81,
+     "critical_proxy": 3553.553390593274,
+     "mass_over_proxy": 0.7294107376749613,
+     "cap_centre": [
+      0.10192909266031745,
+      0.0,
+      0.9947916666666666
+     ]
+    },
+    {
+     "config": "two_plane_B40_M1105_k200",
+     "n": 3200,
+     "theta": 0.164702083557,
+     "max_cap_mass": 8192,
+     "cap_share": 1.0,
+     "max_cap_over_n": 2.56,
+     "critical_proxy": 4008.7648112506117,
+     "mass_over_proxy": 2.0435222283455303,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B40_M1105_k200",
+     "n": 3200,
+     "theta": 0.25,
+     "max_cap_mass": 8192,
+     "cap_share": 1.0,
+     "max_cap_over_n": 2.56,
+     "critical_proxy": 6028.42712474619,
+     "mass_over_proxy": 1.3588950866425047,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B40_M1105_k200",
+     "n": 3200,
+     "theta": 0.260500365479,
+     "max_cap_mass": 8192,
+     "cap_share": 1.0,
+     "max_cap_over_n": 2.56,
+     "critical_proxy": 6399.999999987262,
+     "mass_over_proxy": 1.2800000000025478,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B40_M1105_k200",
+     "n": 3200,
+     "theta": 0.5,
+     "max_cap_mass": 8192,
+     "cap_share": 1.0,
+     "max_cap_over_n": 2.56,
+     "critical_proxy": 25827.41699796952,
+     "mass_over_proxy": 0.31718231833419624,
+     "cap_centre": [
+      33,
+      4,
+      -200
+     ]
+    },
+    {
+     "config": "two_plane_B40_M1105_k200",
+     "n": 3200,
+     "theta": 1.0,
+     "max_cap_mass": 8192,
+     "cap_share": 1.0,
+     "max_cap_over_n": 2.56,
+     "critical_proxy": 184219.33598375617,
+     "mass_over_proxy": 0.04446873047421223,
+     "cap_centre": [
+      33,
+      4,
+      -200
+     ]
+    },
+    {
+     "config": "two_plane_B40_M1105_k200",
+     "n": 3200,
+     "theta": 3.14159265359,
+     "max_cap_mass": 8192,
+     "cap_share": 1.0,
+     "max_cap_over_n": 2.56,
+     "critical_proxy": 5615935.615997606,
+     "mass_over_proxy": 0.001458706181862946,
+     "cap_centre": [
+      33,
+      4,
+      -200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "two_plane_B320_M1105_k320",
+   "n": 204800,
+   "note": "two planar grid copies; all cross directions in cap angle 0.103509",
+   "stats": {
+    "U": 2857472,
+    "D": 32,
+    "Q": 255192971008,
+    "D_eff": 31.995968378486538,
+    "max_r": 90692,
+    "mean_r": 89296.0
+   },
+   "caps": [
+    {
+     "config": "two_plane_B320_M1105_k320",
+     "n": 204800,
+     "theta": 0.0625,
+     "max_cap_mass": 625356,
+     "cap_share": 0.21884938855043898,
+     "max_cap_over_n": 3.05349609375,
+     "critical_proxy": 227427.41699796953,
+     "mass_over_proxy": 2.7496948620120993,
+     "cap_centre": [
+      32,
+      9,
+      -320
+     ]
+    },
+    {
+     "config": "two_plane_B320_M1105_k320",
+     "n": 204800,
+     "theta": 0.103508558026,
+     "max_cap_mass": 2857472,
+     "cap_share": 1.0,
+     "max_cap_over_n": 13.9525,
+     "critical_proxy": 307583.5713910378,
+     "mass_over_proxy": 9.290067044469136,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B320_M1105_k320",
+     "n": 204800,
+     "theta": 0.125,
+     "max_cap_mass": 2857472,
+     "cap_share": 1.0,
+     "max_cap_over_n": 13.9525,
+     "critical_proxy": 385819.3359837562,
+     "mass_over_proxy": 7.406243631398261,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B320_M1105_k320",
+     "n": 204800,
+     "theta": 0.13025018274,
+     "max_cap_mass": 2857472,
+     "cap_share": 1.0,
+     "max_cap_over_n": 13.9525,
+     "critical_proxy": 409600.00000154326,
+     "mass_over_proxy": 6.9762499999737155,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B320_M1105_k320",
+     "n": 204800,
+     "theta": 0.25,
+     "max_cap_mass": 2857472,
+     "cap_share": 1.0,
+     "max_cap_over_n": 13.9525,
+     "critical_proxy": 1652954.6878700494,
+     "mass_over_proxy": 1.7287055845929191,
+     "cap_centre": [
+      33,
+      4,
+      -320
+     ]
+    },
+    {
+     "config": "two_plane_B320_M1105_k320",
+     "n": 204800,
+     "theta": 0.5,
+     "max_cap_mass": 2857472,
+     "cap_share": 1.0,
+     "max_cap_over_n": 13.9525,
+     "critical_proxy": 11790037.502960395,
+     "mass_over_proxy": 0.2423632663833774,
+     "cap_centre": [
+      33,
+      4,
+      -320
+     ]
+    },
+    {
+     "config": "two_plane_B320_M1105_k320",
+     "n": 204800,
+     "theta": 1.0,
+     "max_cap_mass": 2857472,
+     "cap_share": 1.0,
+     "max_cap_over_n": 13.9525,
+     "critical_proxy": 92886700.02368316,
+     "mass_over_proxy": 0.030762983282552135,
+     "cap_centre": [
+      33,
+      4,
+      -320
+     ]
+    },
+    {
+     "config": "two_plane_B320_M1105_k320",
+     "n": 204800,
+     "theta": 3.14159265359,
+     "max_cap_mass": 2857472,
+     "cap_share": 1.0,
+     "max_cap_over_n": 13.9525,
+     "critical_proxy": 2873925435.3907743,
+     "mass_over_proxy": 0.00099427492613825,
+     "cap_centre": [
+      33,
+      4,
+      -320
+     ]
+    }
+   ]
+  },
+  {
+   "name": "two_plane_B3200_M32045_k3200",
+   "n": 20480000,
+   "note": "two planar grid copies; all cross directions in cap angle 0.055883",
+   "stats": {
+    "U": 609560352,
+    "D": 64,
+    "Q": 5806020802926336,
+    "D_eff": 63.99629545644915,
+    "max_r": 9661158,
+    "mean_r": 9524380.5
+   },
+   "caps": [
+    {
+     "config": "two_plane_B3200_M32045_k3200",
+     "n": 20480000,
+     "theta": 0.055882747079,
+     "max_cap_mass": 609560352,
+     "cap_share": 1.0,
+     "max_cap_over_n": 29.7636890625,
+     "critical_proxy": 36654399.63435213,
+     "mass_over_proxy": 16.629936871990836,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B3200_M32045_k3200",
+     "n": 20480000,
+     "theta": 0.060456779378,
+     "max_cap_mass": 609560352,
+     "cap_share": 1.0,
+     "max_cap_over_n": 29.7636890625,
+     "critical_proxy": 40959999.999950275,
+     "mass_over_proxy": 14.881844531268067,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B3200_M32045_k3200",
+     "n": 20480000,
+     "theta": 0.0625,
+     "max_cap_mass": 609560352,
+     "cap_share": 1.0,
+     "max_cap_over_n": 29.7636890625,
+     "critical_proxy": 43107416.99796952,
+     "mass_over_proxy": 14.140498189179647,
+     "cap_centre": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "config": "two_plane_B3200_M32045_k3200",
+     "n": 20480000,
+     "theta": 0.125,
+     "max_cap_mass": 609560352,
+     "cap_share": 1.0,
+     "max_cap_over_n": 29.7636890625,
+     "critical_proxy": 201499335.98375615,
+     "mass_over_proxy": 3.0251233783179297,
+     "cap_centre": [
+      179,
+      2,
+      -3200
+     ]
+    },
+    {
+     "config": "two_plane_B3200_M32045_k3200",
+     "n": 20480000,
+     "theta": 0.25,
+     "max_cap_mass": 609560352,
+     "cap_share": 1.0,
+     "max_cap_over_n": 29.7636890625,
+     "critical_proxy": 1468634687.8700492,
+     "mass_over_proxy": 0.41505240005194294,
+     "cap_centre": [
+      179,
+      2,
+      -3200
+     ]
+    },
+    {
+     "config": "two_plane_B3200_M32045_k3200",
+     "n": 20480000,
+     "theta": 0.5,
+     "max_cap_mass": 609560352,
+     "cap_share": 1.0,
+     "max_cap_over_n": 29.7636890625,
+     "critical_proxy": 11605717502.960394,
+     "mass_over_proxy": 0.05252241852729165,
+     "cap_centre": [
+      179,
+      2,
+      -3200
+     ]
+    },
+    {
+     "config": "two_plane_B3200_M32045_k3200",
+     "n": 20480000,
+     "theta": 1.0,
+     "max_cap_mass": 609560352,
+     "cap_share": 1.0,
+     "max_cap_over_n": 29.7636890625,
+     "critical_proxy": 92702380023.68315,
+     "mass_over_proxy": 0.0065754552563189045,
+     "cap_centre": [
+      179,
+      2,
+      -3200
+     ]
+    },
+    {
+     "config": "two_plane_B3200_M32045_k3200",
+     "n": 20480000,
+     "theta": 3.14159265359,
+     "max_cap_mass": 609560352,
+     "cap_share": 1.0,
+     "max_cap_over_n": 29.7636890625,
+     "critical_proxy": 2873741115390.774,
+     "mass_over_proxy": 0.00021211387091739175,
+     "cap_centre": [
+      179,
+      2,
+      -3200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "random_500",
+   "n": 500,
+   "note": "generic integer control; exact pairwise check gives U=0",
+   "stats": {
+    "U": 0,
+    "D": 0,
+    "Q": 0,
+    "D_eff": 0.0,
+    "max_r": 0,
+    "mean_r": 0.0
+   },
+   "caps": [
+    {
+     "config": "random_500",
+     "n": 500,
+     "theta": 0.0625,
+     "max_cap_mass": 0,
+     "cap_share": 0.0,
+     "max_cap_over_n": 0.0,
+     "critical_proxy": 502.7295751678464,
+     "mass_over_proxy": 0.0,
+     "cap_centre": null
+    },
+    {
+     "config": "random_500",
+     "n": 500,
+     "theta": 0.125,
+     "max_cap_mass": 0,
+     "cap_share": 0.0,
+     "max_cap_over_n": 0.0,
+     "critical_proxy": 521.8366013427714,
+     "mass_over_proxy": 0.0,
+     "cap_centre": null
+    },
+    {
+     "config": "random_500",
+     "n": 500,
+     "theta": 0.25,
+     "max_cap_mass": 0,
+     "cap_share": 0.0,
+     "max_cap_over_n": 0.0,
+     "critical_proxy": 674.6928107421711,
+     "mass_over_proxy": 0.0,
+     "cap_centre": null
+    },
+    {
+     "config": "random_500",
+     "n": 500,
+     "theta": 0.354953665976,
+     "max_cap_mass": 0,
+     "cap_share": 0.0,
+     "max_cap_over_n": 0.0,
+     "critical_proxy": 1000.0000000018719,
+     "mass_over_proxy": 0.0,
+     "cap_centre": null
+    },
+    {
+     "config": "random_500",
+     "n": 500,
+     "theta": 0.5,
+     "max_cap_mass": 0,
+     "cap_share": 0.0,
+     "max_cap_over_n": 0.0,
+     "critical_proxy": 1897.5424859373686,
+     "mass_over_proxy": 0.0,
+     "cap_centre": null
+    },
+    {
+     "config": "random_500",
+     "n": 500,
+     "theta": 1.0,
+     "max_cap_mass": 0,
+     "cap_share": 0.0,
+     "max_cap_over_n": 0.0,
+     "critical_proxy": 11680.339887498949,
+     "mass_over_proxy": 0.0,
+     "cap_centre": null
+    },
+    {
+     "config": "random_500",
+     "n": 500,
+     "theta": 3.14159265359,
+     "max_cap_mass": 0,
+     "cap_share": 0.0,
+     "max_cap_over_n": 0.0,
+     "critical_proxy": 347160.71193165303,
+     "mass_over_proxy": 0.0,
+     "cap_centre": null
+    }
+   ]
+  }
+ ]
+}

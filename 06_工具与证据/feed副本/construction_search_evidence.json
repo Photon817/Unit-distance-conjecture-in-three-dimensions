@@ -1,0 +1,476 @@
+{
+ "scope": "L1/L2 exact integer construction search; NOT L0 theorems, no claim that lattice is globally optimal",
+ "families": {
+  "lattice_ball": [
+   {
+    "B": 6,
+    "family": "lattice_ball",
+    "best": {
+     "N": 6,
+     "lambda": 0.649271716809642,
+     "n": 123,
+     "U": 624,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 10.146341463414634,
+     "D_over_n13L": 1.5357773301458837,
+     "maxd_over_n13L": 3.0715546602917674,
+     "epsilon": 0.42276422764227645
+    }
+   },
+   {
+    "B": 8,
+    "family": "lattice_ball",
+    "best": {
+     "N": 6,
+     "lambda": 0.6085664465254796,
+     "n": 257,
+     "U": 1704,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 13.26070038910506,
+     "D_over_n13L": 1.1014195546271002,
+     "maxd_over_n13L": 2.2028391092542003,
+     "epsilon": 0.5525291828793775
+    }
+   },
+   {
+    "B": 10,
+    "family": "lattice_ball",
+    "best": {
+     "N": 26,
+     "lambda": 0.7364008853854213,
+     "n": 515,
+     "U": 5568,
+     "D": 36,
+     "max_degree": 32,
+     "mean_degree": 21.623300970873785,
+     "D_over_n13L": 2.4520244998286107,
+     "maxd_over_n13L": 2.1795773331809873,
+     "epsilon": 0.30032362459546924
+    }
+   },
+   {
+    "B": 12,
+    "family": "lattice_ball",
+    "best": {
+     "N": 26,
+     "lambda": 0.7830871766985196,
+     "n": 925,
+     "U": 13560,
+     "D": 36,
+     "max_degree": 72,
+     "mean_degree": 29.318918918918918,
+     "D_over_n13L": 1.9230680666711426,
+     "maxd_over_n13L": 3.846136133342285,
+     "epsilon": 0.4072072072072072
+    }
+   }
+  ],
+  "fcc_ball": [
+   {
+    "B": 6,
+    "family": "fcc_ball",
+    "best": {
+     "N": 6,
+     "lambda": 0.9092670610452439,
+     "n": 55,
+     "U": 264,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 9.6,
+     "D_over_n13L": 2.2731676526131097,
+     "maxd_over_n13L": 4.546335305226219,
+     "epsilon": 0.4
+    }
+   },
+   {
+    "B": 8,
+    "family": "fcc_ball",
+    "best": {
+     "N": 6,
+     "lambda": 0.8180127497353654,
+     "n": 141,
+     "U": 960,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 13.617021276595745,
+     "D_over_n13L": 1.4417474714085812,
+     "maxd_over_n13L": 2.8834949428171623,
+     "epsilon": 0.5673758865248227
+    }
+   },
+   {
+    "B": 10,
+    "family": "fcc_ball",
+    "best": {
+     "N": 26,
+     "lambda": 0.9777744573626874,
+     "n": 249,
+     "U": 2616,
+     "D": 36,
+     "max_degree": 28,
+     "mean_degree": 21.012048192771083,
+     "D_over_n13L": 3.3504473378437036,
+     "maxd_over_n13L": 2.6059034849895473,
+     "epsilon": 0.2918340026773762
+    }
+   },
+   {
+    "B": 12,
+    "family": "fcc_ball",
+    "best": {
+     "N": 26,
+     "lambda": 1.05057398865389,
+     "n": 459,
+     "U": 6744,
+     "D": 36,
+     "max_degree": 72,
+     "mean_degree": 29.38562091503268,
+     "D_over_n13L": 2.5740932070754554,
+     "maxd_over_n13L": 5.148186414150911,
+     "epsilon": 0.4081336238198983
+    }
+   }
+  ],
+  "bcc_ball": [
+   {
+    "B": 6,
+    "family": "bcc_ball",
+    "best": {
+     "N": 11,
+     "lambda": 0.7452994166165453,
+     "n": 27,
+     "U": 72,
+     "D": 12,
+     "max_degree": 9,
+     "mean_degree": 5.333333333333333,
+     "D_over_n13L": 3.3538473747744533,
+     "maxd_over_n13L": 2.51538553108084,
+     "epsilon": 0.2222222222222222
+    }
+   },
+   {
+    "B": 8,
+    "family": "bcc_ball",
+    "best": {
+     "N": 11,
+     "lambda": 0.8354383507171749,
+     "n": 65,
+     "U": 312,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 9.6,
+     "D_over_n13L": 2.0885958767929367,
+     "maxd_over_n13L": 4.177191753585873,
+     "epsilon": 0.4
+    }
+   },
+   {
+    "B": 10,
+    "family": "bcc_ball",
+    "best": {
+     "N": 11,
+     "lambda": 0.7678107028899904,
+     "n": 137,
+     "U": 864,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 12.613138686131387,
+     "D_over_n13L": 1.4609731429990096,
+     "maxd_over_n13L": 2.921946285998019,
+     "epsilon": 0.5255474452554745
+    }
+   },
+   {
+    "B": 12,
+    "family": "bcc_ball",
+    "best": {
+     "N": 11,
+     "lambda": 0.6781052919102415,
+     "n": 259,
+     "U": 1920,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 14.826254826254827,
+     "D_over_n13L": 1.0976829412797033,
+     "maxd_over_n13L": 2.1953658825594067,
+     "epsilon": 0.6177606177606177
+    }
+   }
+  ],
+  "ball_deletion": [
+   {
+    "p": 1.0,
+    "family": "ball_deletion",
+    "B": 10,
+    "best": {
+     "N": 26,
+     "lambda": 0.7364008853854213,
+     "n": 515,
+     "U": 5568,
+     "D": 36,
+     "max_degree": 32,
+     "mean_degree": 21.623300970873785,
+     "D_over_n13L": 2.4520244998286107,
+     "maxd_over_n13L": 2.1795773331809873,
+     "epsilon": 0.30032362459546924
+    }
+   },
+   {
+    "p": 0.9,
+    "family": "ball_deletion",
+    "B": 10,
+    "best": {
+     "N": 26,
+     "lambda": 0.6809234756505046,
+     "n": 457,
+     "U": 4344,
+     "D": 36,
+     "max_degree": 30,
+     "mean_degree": 19.0109409190372,
+     "D_over_n13L": 2.5788565887205563,
+     "maxd_over_n13L": 2.1490471572671304,
+     "epsilon": 0.26404084609773887
+    }
+   },
+   {
+    "p": 0.7,
+    "family": "ball_deletion",
+    "B": 10,
+    "best": {
+     "N": 26,
+     "lambda": 0.6021882122277551,
+     "n": 366,
+     "U": 2799,
+     "D": 36,
+     "max_degree": 26,
+     "mean_degree": 15.295081967213115,
+     "D_over_n13L": 2.8347380794258297,
+     "maxd_over_n13L": 2.0473108351408773,
+     "epsilon": 0.21243169398907105
+    }
+   },
+   {
+    "p": 0.5,
+    "family": "ball_deletion",
+    "B": 10,
+    "best": {
+     "N": 26,
+     "lambda": 0.46435119992360024,
+     "n": 234,
+     "U": 1136,
+     "D": 36,
+     "max_degree": 17,
+     "mean_degree": 9.709401709401709,
+     "D_over_n13L": 3.443393052954584,
+     "maxd_over_n13L": 1.6260467194507757,
+     "epsilon": 0.13485280151946819
+    }
+   }
+  ],
+  "crt_box": [
+   {
+    "m": 2,
+    "family": "crt_box",
+    "B": 10,
+    "best": {
+     "N": 11,
+     "lambda": 0.46923697605235376,
+     "n": 500,
+     "U": 3402,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 13.608,
+     "D_over_n13L": 0.827578441009442,
+     "maxd_over_n13L": 1.655156882018884,
+     "epsilon": 0.567
+    }
+   },
+   {
+    "m": 3,
+    "family": "crt_box",
+    "B": 10,
+    "best": {
+     "N": 6,
+     "lambda": 0.30980458152067686,
+     "n": 340,
+     "U": 1296,
+     "D": 6,
+     "max_degree": 12,
+     "mean_degree": 7.623529411764705,
+     "D_over_n13L": 0.4876553598010653,
+     "maxd_over_n13L": 0.9753107196021306,
+     "epsilon": 0.6352941176470588
+    }
+   },
+   {
+    "m": 5,
+    "family": "crt_box",
+    "B": 10,
+    "best": {
+     "N": 41,
+     "lambda": 0.170239792522459,
+     "n": 200,
+     "U": 332,
+     "D": 6,
+     "max_degree": 6,
+     "mean_degree": 3.32,
+     "D_over_n13L": 0.6153245512859963,
+     "maxd_over_n13L": 0.6153245512859963,
+     "epsilon": 0.27666666666666667
+    }
+   },
+   {
+    "m": 7,
+    "family": "crt_box",
+    "B": 10,
+    "best": {
+     "N": 26,
+     "lambda": 0.4315710621834548,
+     "n": 143,
+     "U": 517,
+     "D": 9,
+     "max_degree": 15,
+     "mean_degree": 7.230769230769231,
+     "D_over_n13L": 1.074336473946047,
+     "maxd_over_n13L": 1.7905607899100782,
+     "epsilon": 0.4017094017094017
+    }
+   }
+  ],
+  "layer_shift": [
+   {
+    "B": 6,
+    "family": "layer_shift",
+    "best": {
+     "N": 6,
+     "lambda": 0.5505531079751322,
+     "n": 216,
+     "U": 1200,
+     "D": 12,
+     "max_degree": 24,
+     "mean_degree": 11.11111111111111,
+     "D_over_n13L": 1.1891947132262852,
+     "maxd_over_n13L": 2.3783894264525705,
+     "epsilon": 0.46296296296296297
+    }
+   },
+   {
+    "B": 8,
+    "family": "layer_shift",
+    "best": {
+     "N": 26,
+     "lambda": 0.6945301136357322,
+     "n": 512,
+     "U": 5208,
+     "D": 36,
+     "max_degree": 24,
+     "mean_degree": 20.34375,
+     "D_over_n13L": 2.4580604943421296,
+     "maxd_over_n13L": 1.6387069962280865,
+     "epsilon": 0.2825520833333333
+    }
+   },
+   {
+    "B": 10,
+    "family": "layer_shift",
+    "best": {
+     "N": 26,
+     "lambda": 0.7301911081922049,
+     "n": 1000,
+     "U": 14112,
+     "D": 36,
+     "max_degree": 60,
+     "mean_degree": 28.224,
+     "D_over_n13L": 1.8627324188576648,
+     "maxd_over_n13L": 3.1045540314294415,
+     "epsilon": 0.392
+    }
+   },
+   {
+    "B": 12,
+    "family": "layer_shift",
+    "best": {
+     "N": 41,
+     "lambda": 0.7344055378074283,
+     "n": 1728,
+     "U": 30592,
+     "D": 48,
+     "max_degree": 72,
+     "mean_degree": 35.407407407407405,
+     "D_over_n13L": 1.9911915836787168,
+     "maxd_over_n13L": 2.9867873755180754,
+     "epsilon": 0.36882716049382713
+    }
+   }
+  ],
+  "unimodular_shear": [
+   {
+    "M": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "family": "unimodular_shear",
+    "B": 8,
+    "retention": {
+     "original_edges": 1704,
+     "kept_edges": 284,
+     "retention": 0.16666666666666666
+    }
+   },
+   {
+    "M": [
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "family": "unimodular_shear",
+    "B": 8,
+    "retention": {
+     "original_edges": 1704,
+     "kept_edges": 284,
+     "retention": 0.16666666666666666
+    }
+   }
+  ]
+ },
+ "verdict": {
+  "corrected_target": "critical config lambda~O(1) & non-hub; P3 scaling lock is universal so NOT a filter",
+  "periodic_ball_lambda_range": [
+   0.6085664465254796,
+   0.7830871766985196
+  ],
+  "nonperiodic_lambda_collapse": true,
+  "integer_lattice_rigidity": "the orthogonal subgroup of GL(3,Z) is signed permutations; a unimodular non-orthogonal shear is NOT globally distance-preserving, so it cannot turn a lattice into a new all-unit-distance config -- measured retention of original N-edges is partial (directions in the shear fixed plane survive) but the sheared set is still a lattice, hence periodic",
+  "shear_retention_measured": [
+   0.16666666666666666,
+   0.16666666666666666
+  ]
+ }
+}

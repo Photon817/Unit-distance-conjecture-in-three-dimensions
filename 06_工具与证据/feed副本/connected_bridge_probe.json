@@ -1,0 +1,391 @@
+{
+  "status": "EXACT_COUNTEREXAMPLE",
+  "generated_at": "2026-11-26T00:03:49.030190+08:00",
+  "field": {
+    "definition": "L=Q(sqrt2,sqrt3,sqrt5,v), v=sqrt(93-2sqrt2)",
+    "degree_over_Q": 16,
+    "degree_justification": "minimal polynomial x^4-186x^2+8641 is irreducible; if v were in K=Q(sqrt2,sqrt3,sqrt5), its conjugate sqrt(93+2sqrt2) would also be in K, hence sqrt(8641) in K, impossible because the quadratic subfields of K have squarefree radicands in {2,3,5,6,10,15,30}",
+    "basis": [
+      "1",
+      "sqrt2",
+      "sqrt3",
+      "sqrt6",
+      "sqrt5",
+      "sqrt10",
+      "sqrt15",
+      "sqrt30",
+      "v",
+      "v*sqrt2",
+      "v*sqrt3",
+      "v*sqrt6",
+      "v*sqrt5",
+      "v*sqrt10",
+      "v*sqrt15",
+      "v*sqrt30"
+    ],
+    "selftest": {
+      "status": "PASS",
+      "basis": [
+        "1",
+        "sqrt2",
+        "sqrt3",
+        "sqrt6",
+        "sqrt5",
+        "sqrt10",
+        "sqrt15",
+        "sqrt30",
+        "v",
+        "v*sqrt2",
+        "v*sqrt3",
+        "v*sqrt6",
+        "v*sqrt5",
+        "v*sqrt10",
+        "v*sqrt15",
+        "v*sqrt30"
+      ],
+      "relation": "v^2 = 93 - 2*sqrt2",
+      "random_triples_checked": 120,
+      "checks": [
+        "commutativity",
+        "associativity",
+        "distributivity",
+        "v^2 relation"
+      ]
+    }
+  },
+  "base_configuration": {
+    "family": "cubic",
+    "side": 10,
+    "norm2": 26,
+    "n": 1000,
+    "U": 14472,
+    "U_over_n_4_3": 1.4472000000000007,
+    "components": 2,
+    "component_sizes": [
+      500,
+      500
+    ],
+    "cross_component_edges_after_translation": 0,
+    "cross_edge_proof": "d.t is irrational for every nonzero lattice difference d, because sqrt2,sqrt3,sqrt5 are Q-linearly independent"
+  },
+  "bridge_formula": {
+    "p": "(0,0,0)",
+    "q": "(1+sqrt2, sqrt3, sqrt5)",
+    "r_plus": "((1+sqrt2)/2, sqrt3/2+v*sqrt10/8, sqrt5/2-v*sqrt6/8)",
+    "r_minus": "((1+sqrt2)/2, sqrt3/2-v*sqrt10/8, sqrt5/2+v*sqrt6/8)",
+    "v": "sqrt(93-2*sqrt2)",
+    "note": "both bridges are at squared distance 26 from p and q; after scaling by 1/sqrt(26) both edges have length 1"
+  },
+  "cases": [
+    {
+      "label": "single_bridge",
+      "n": 1001,
+      "U": 14474,
+      "U_over_n_4_3": 1.4454723823454734,
+      "original_edges": 14472,
+      "added_edges": 2,
+      "bridge_count": 1,
+      "bridge_endpoints": [
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "connected": true,
+      "connected_after_removing_any_one_added_bridge": false,
+      "original_components": 2,
+      "component_sizes_before_bridge": [
+        500,
+        500
+      ],
+      "cross_component_edges_after_translation": 0,
+      "edge_direction_rank_over_Q": 3,
+      "all_point_difference_rank_over_Q": 6,
+      "no_single_rank3_lattice": true,
+      "exact_distance_checks": 1000,
+      "bridge_degree_exact": 2,
+      "rank_basis": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "label": "double_bridge",
+      "n": 1002,
+      "U": 14476,
+      "U_over_n_4_3": 1.4437487206493016,
+      "original_edges": 14472,
+      "added_edges": 4,
+      "bridge_count": 2,
+      "bridge_endpoints": [
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "connected": true,
+      "connected_after_removing_any_one_added_bridge": true,
+      "original_components": 2,
+      "component_sizes_before_bridge": [
+        500,
+        500
+      ],
+      "cross_component_edges_after_translation": 0,
+      "edge_direction_rank_over_Q": 3,
+      "all_point_difference_rank_over_Q": 6,
+      "no_single_rank3_lattice": true,
+      "exact_distance_checks": 2001,
+      "bridge_degree_exact": 2,
+      "rank_basis": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "conclusions": {
+    "literal_connected_single_lattice_H2": "REFUTED exactly: connected, U/n^(4/3)>1.44, full difference rank 6",
+    "scope": "no single rank-3 lattice with any real basis contains P, since a 3-generator lattice has difference Q-rank at most 3",
+    "corrected_direction": "H2'_piecewise: after deleting o(n) points, P splits into O(1) commensurable clusters; connectors must contribute lower-order edge counts",
+    "not_affected": "known upper bounds and the lower-bound constructions are unchanged"
+  }
+}

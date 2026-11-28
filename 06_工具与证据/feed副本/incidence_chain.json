@@ -1,0 +1,420 @@
+{
+  "incidence_chain": {
+    "claim": "association-chain decomposition: triangle criterion as the arithmetic/generic split for the d=3 upper bound",
+    "proved_necessary": {
+      "statement": "No non-degenerate equilateral triangle in Q^3; hence Q^3 unit-distance graphs are triangle-free",
+      "proof": "mod-4 infinite descent (NOT an area argument)",
+      "selftest": {
+        "limit": 60,
+        "counterexamples": [],
+        "proof": "mod-4 infinite descent (see module docstring); an area argument is INVALID in 3D since lattice-triangle areas need not be half-integers"
+      }
+    },
+    "chain_map": {
+      "bounds": [
+        {
+          "year": 2011,
+          "bound": "O(n^{3/2})",
+          "tool": "polynomial partitioning (Guth-Katz + co-prime recursion)",
+          "note": "partitioning alone stalled here for a decade"
+        },
+        {
+          "year": 2022,
+          "bound": "O(n^{295/197+eps}) = O(n^{3/2-1/394+eps})",
+          "tool": "cutting circles in R^3 into pseudo-segments",
+          "note": "the gain is from cuttings, not deeper partitioning"
+        },
+        {
+          "year": 2026,
+          "bound": "conjecture O(n^{4/3}) (lower Omega(n^{4/3} loglog n))",
+          "tool": "open",
+          "note": "target"
+        }
+      ],
+      "frontier": "multiscale methods (Wang-Zahl 2025 solved 3D Kakeya)",
+      "criterion_insertion_point": "classification step of the incidence chain: T=0 is an exactly checkable necessary condition for Q^3 structure; on that branch the unit-distance pairs have empty common-neighbour circles, so the arithmetic (r3 / class number) bound applies",
+      "honesty": "T=0 is necessary, NOT sufficient: generic real point sets also have T=0 a.s. but span only O(n) unit distances"
+    },
+    "conditional": {
+      "theorem": "CONDITIONAL -- H' (a sharpened form of the lattice reduction)",
+      "statement": "If an n-point set spans >> n^{4/3} unit distances and has T=0, then after scaling it is close to a rational lattice subset; then the proved T1/T2 certificates give the n^{4/3} loglog bound on that branch.",
+      "open": "H' itself is NOT proved. This module proves only the necessary direction (Q^3 => T=0) and measures finite witnesses."
+    },
+    "measured": {
+      "lattice_rows": [
+        {
+          "scale": 3,
+          "side": 8,
+          "n": 512,
+          "u": 3984,
+          "triangles": 0,
+          "triangle_free": true,
+          "u_over_n_4_3": "249/256",
+          "u3_over_n4": "15438249/16777216",
+          "selftest_ok": true,
+          "hash_ok": true,
+          "verified": true,
+          "verification_mode": "verifier",
+          "spec_hash": "8bcb92e6ebe37a27f495dacf9db9ccc2ec9d2a2ce304d433dde7f66124b36cd6"
+        },
+        {
+          "scale": 5,
+          "side": 10,
+          "n": 1000,
+          "u": 6540,
+          "triangles": 0,
+          "triangle_free": true,
+          "u_over_n_4_3": "327/500",
+          "u3_over_n4": "34965783/125000000",
+          "selftest_ok": true,
+          "hash_ok": true,
+          "verified": true,
+          "verification_mode": "verifier",
+          "spec_hash": "18df1d42fbfa70b0d2c4c61798c9a9d428d0ee5e0340650960774a87f71e8e72"
+        },
+        {
+          "scale": 9,
+          "side": 14,
+          "n": 2744,
+          "u": 38508,
+          "triangles": 0,
+          "triangle_free": true,
+          "u_over_n_4_3": "9627/9604",
+          "u3_over_n4": "892221974883/885842380864",
+          "selftest_ok": true,
+          "hash_ok": true,
+          "verified": true,
+          "verification_mode": "verifier",
+          "spec_hash": "8e9aabaecff73e508c66699df2307f8b52d1d5622350aed541e5cc09f344b167"
+        }
+      ],
+      "common_neighbour_circles": {
+        "scale": 3,
+        "n": 512,
+        "by_d2": [
+          {
+            "d2": 1,
+            "pairs": 1344,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 2,
+            "pairs": 2352,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "4",
+            "max_common_neighbours": 4,
+            "pairs_with_3plus": 2352
+          },
+          {
+            "d2": 3,
+            "pairs": 1372,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 4,
+            "pairs": 1152,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "4",
+            "max_common_neighbours": 4,
+            "pairs_with_3plus": 1152
+          },
+          {
+            "d2": 5,
+            "pairs": 4032,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 6,
+            "pairs": 3528,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "4",
+            "max_common_neighbours": 4,
+            "pairs_with_3plus": 3528
+          },
+          {
+            "d2": 8,
+            "pairs": 1728,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 9,
+            "pairs": 3984,
+            "is_unit_pair": true,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 10,
+            "pairs": 3360,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "4",
+            "max_common_neighbours": 4,
+            "pairs_with_3plus": 3360
+          },
+          {
+            "d2": 11,
+            "pairs": 2940,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 12,
+            "pairs": 864,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "6",
+            "max_common_neighbours": 6,
+            "pairs_with_3plus": 864
+          },
+          {
+            "d2": 13,
+            "pairs": 2880,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 14,
+            "pairs": 5040,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 16,
+            "pairs": 768,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "8",
+            "max_common_neighbours": 8,
+            "pairs_with_3plus": 768
+          },
+          {
+            "d2": 17,
+            "pairs": 4848,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 18,
+            "pairs": 3552,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "124/37",
+            "max_common_neighbours": 6,
+            "pairs_with_3plus": 1200
+          },
+          {
+            "d2": 19,
+            "pairs": 2100,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 20,
+            "pairs": 2304,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "2",
+            "max_common_neighbours": 2,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 21,
+            "pairs": 4032,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 22,
+            "pairs": 1800,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 24,
+            "pairs": 1728,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "2",
+            "max_common_neighbours": 2,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 25,
+            "pairs": 2496,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 26,
+            "pairs": 5376,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "5/4",
+            "max_common_neighbours": 2,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 27,
+            "pairs": 2264,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 29,
+            "pairs": 4608,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 30,
+            "pairs": 3024,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "2",
+            "max_common_neighbours": 2,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 32,
+            "pairs": 768,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "2",
+            "max_common_neighbours": 2,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 33,
+            "pairs": 2640,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 34,
+            "pairs": 2640,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "10/11",
+            "max_common_neighbours": 2,
+            "pairs_with_3plus": 0
+          },
+          {
+            "d2": 35,
+            "pairs": 2520,
+            "is_unit_pair": false,
+            "mean_common_neighbours": "0",
+            "max_common_neighbours": 0,
+            "pairs_with_3plus": 0
+          }
+        ]
+      },
+      "rational_scaling_control": {
+        "scale": 3,
+        "side": 8,
+        "description": "rational points (x/2, y/2, z/2+1/4) cleared by 4",
+        "U_at_native_scale_2s": 3984,
+        "T_at_native_scale_2s": 0,
+        "T_is_zero": true,
+        "U_original_integer_set": 3984,
+        "note": "T=0 persists for rational (non-integer) point sets; U depends on the distance arithmetic of the chosen scale"
+      },
+      "real_equilateral_control": {
+        "points": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.5,
+            0.8660254037844386,
+            0.0
+          ]
+        ],
+        "unit_edges": 3,
+        "triangles": 1,
+        "note": "real coordinates; shows T>0 is possible outside Q^3. Not a witness: the verifier requires integer points."
+      }
+    }
+  },
+  "claim": "incidence chain -- triangle criterion -- upper-bound split",
+  "rows": [
+    {
+      "scale": 3,
+      "side": 8,
+      "n": 512,
+      "u": 3984,
+      "triangles": 0,
+      "triangle_free": true,
+      "u_over_n_4_3": "249/256",
+      "u3_over_n4": "15438249/16777216",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": true,
+      "verification_mode": "verifier",
+      "spec_hash": "8bcb92e6ebe37a27f495dacf9db9ccc2ec9d2a2ce304d433dde7f66124b36cd6"
+    },
+    {
+      "scale": 5,
+      "side": 10,
+      "n": 1000,
+      "u": 6540,
+      "triangles": 0,
+      "triangle_free": true,
+      "u_over_n_4_3": "327/500",
+      "u3_over_n4": "34965783/125000000",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": true,
+      "verification_mode": "verifier",
+      "spec_hash": "18df1d42fbfa70b0d2c4c61798c9a9d428d0ee5e0340650960774a87f71e8e72"
+    },
+    {
+      "scale": 9,
+      "side": 14,
+      "n": 2744,
+      "u": 38508,
+      "triangles": 0,
+      "triangle_free": true,
+      "u_over_n_4_3": "9627/9604",
+      "u3_over_n4": "892221974883/885842380864",
+      "selftest_ok": true,
+      "hash_ok": true,
+      "verified": true,
+      "verification_mode": "verifier",
+      "spec_hash": "8e9aabaecff73e508c66699df2307f8b52d1d5622350aed541e5cc09f344b167"
+    }
+  ],
+  "spec_hash_unchanged": "f2e8d8a7639be601d376611e69ec4dcc9eba020765fbe33e5d2560a679c38895"
+}

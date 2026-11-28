@@ -1,0 +1,547 @@
+{
+  "claim": "reverse implication -- counterexample -- corrected fingerprint",
+  "refuted": {
+    "R1": "U >> n^{4/3} => bipartite: FALSE (D3 box, N=66, U/n^{4/3}=1.50 > best square box 1.2724, non-bipartite)",
+    "R2": "U >> n^{4/3} => T=0: FALSE (D3 box, N=2, T=13500 at B=16)",
+    "R3": "L1 bipartite template is an artifact of the perfect-square encoding: v2(s^2) is always even; verifier excludes N=66",
+    "best_nonbipartite": {
+      "side": 16,
+      "norm2": 66,
+      "n": 2048,
+      "U": 38952,
+      "T": 0,
+      "bipartite": false,
+      "U_over_n_4_3": 1.4976942363130228,
+      "A_over_CS_float": 1.0057502878560618
+    }
+  },
+  "proved": {
+    "L0": {
+      "limit": 120,
+      "checked": 101,
+      "mismatches": [],
+      "law": "N=4^a*m, m odd => parity weight 1 or 3 (odd) => bipartite; m==2 mod 4 => weight 2 => non-bipartite (F_2^3 weight-2 subgraph contains triangles)"
+    },
+    "L2_prime": "A >= 4U^2/r(N) holds for ALL N; near-tightness A/CS~1 persists at N=66 (encoding-independent)"
+  },
+  "corrected": {
+    "fingerprint": "commensurability (Q-rank of the difference module <= 3), invariant under the choice of squared distance",
+    "check": {
+      "rank_over_Q": 3,
+      "commensurable": true,
+      "realised_directions": 96,
+      "note": "rank<=3 means the point set is congruent to a subset of a rank-3 lattice; invariant under choice of norm2"
+    }
+  },
+  "open": {
+    "H2_prime": "U >> n^{4/3} => commensurable rational lattice: OPEN; this is the geometric core of the conjecture",
+    "note": "T1/T2 certificates apply only AFTER commensurability is established; they cannot prove it"
+  },
+  "rows": [
+    {
+      "norm2": 2,
+      "v2_norm2": 1,
+      "n": 500,
+      "r_N": 12,
+      "U": 2430,
+      "T": 2916,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 1968300,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.6123216302489086,
+      "A_over_n_7_3": 0.9919610410032307,
+      "min_m": 405,
+      "max_m": 405,
+      "side": 10,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 6,
+      "v2_norm2": 1,
+      "n": 500,
+      "r_N": 24,
+      "U": 3888,
+      "T": 2048,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 2519424,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.9797146083982539,
+      "A_over_n_7_3": 1.2697101324841353,
+      "min_m": 324,
+      "max_m": 324,
+      "side": 10,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 22,
+      "v2_norm2": 1,
+      "n": 500,
+      "r_N": 24,
+      "U": 2352,
+      "T": 0,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 921984,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.5926668618705486,
+      "A_over_n_7_3": 0.4646508197065095,
+      "min_m": 196,
+      "max_m": 196,
+      "side": 10,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 66,
+      "v2_norm2": 1,
+      "n": 500,
+      "r_N": 96,
+      "U": 3816,
+      "T": 0,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 607392,
+      "A_over_CS": "2812/2809",
+      "A_over_CS_float": 1.001067995728017,
+      "U_over_n_4_3": 0.9615717452797676,
+      "A_over_n_7_3": 0.3061063865350985,
+      "min_m": 75,
+      "max_m": 81,
+      "side": 10,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 2,
+      "v2_norm2": 1,
+      "n": 2048,
+      "r_N": 12,
+      "U": 10800,
+      "T": 13500,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 38880000,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.4152571819721875,
+      "A_over_n_7_3": 0.7299442651854845,
+      "min_m": 1800,
+      "max_m": 1800,
+      "side": 16,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 6,
+      "v2_norm2": 1,
+      "n": 2048,
+      "r_N": 24,
+      "U": 18900,
+      "T": 10976,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 59535000,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.7267000684513281,
+      "A_over_n_7_3": 1.117727156065273,
+      "min_m": 1575,
+      "max_m": 1575,
+      "side": 16,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 22,
+      "v2_norm2": 1,
+      "n": 2048,
+      "r_N": 24,
+      "U": 14196,
+      "T": 0,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 33587736,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.5458324958589975,
+      "A_over_n_7_3": 0.6305857837902274,
+      "min_m": 1183,
+      "max_m": 1183,
+      "side": 16,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 66,
+      "v2_norm2": 1,
+      "n": 2048,
+      "r_N": 96,
+      "U": 38952,
+      "T": 0,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 63582624,
+      "A_over_CS": "294364/292681",
+      "A_over_CS_float": 1.0057502878560618,
+      "U_over_n_4_3": 1.4976942363130228,
+      "A_over_n_7_3": 1.1937184093169997,
+      "min_m": 726,
+      "max_m": 900,
+      "side": 16,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 2,
+      "v2_norm2": 1,
+      "n": 5324,
+      "r_N": 12,
+      "U": 29106,
+      "T": 37044,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 282386412,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.31308706780821155,
+      "A_over_n_7_3": 0.5705429624108307,
+      "min_m": 4851,
+      "max_m": 4851,
+      "side": 22,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 6,
+      "v2_norm2": 1,
+      "n": 5324,
+      "r_N": 24,
+      "U": 52920,
+      "T": 32000,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 466754400,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.5692492141967482,
+      "A_over_n_7_3": 0.9430462188608771,
+      "min_m": 4410,
+      "max_m": 4410,
+      "side": 22,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 22,
+      "v2_norm2": 1,
+      "n": 5324,
+      "r_N": 24,
+      "U": 43320,
+      "T": 0,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 312770400,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.465984050623642,
+      "A_over_n_7_3": 0.631931789162789,
+      "min_m": 3610,
+      "max_m": 3610,
+      "side": 22,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 66,
+      "v2_norm2": 1,
+      "n": 5324,
+      "r_N": 96,
+      "U": 136296,
+      "T": 0,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 776861280,
+      "A_over_CS": "399620/398161",
+      "A_over_CS_float": 1.0036643468345718,
+      "U_over_n_4_3": 1.4661071598291762,
+      "A_over_n_7_3": 1.5695965430286702,
+      "min_m": 2601,
+      "max_m": 3087,
+      "side": 22,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 2,
+      "v2_norm2": 1,
+      "n": 13500,
+      "r_N": 12,
+      "U": 75690,
+      "T": 97556,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 1909658700,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.23546524510257535,
+      "A_over_n_7_3": 0.440058380291701,
+      "min_m": 12615,
+      "max_m": 12615,
+      "side": 30,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 6,
+      "v2_norm2": 1,
+      "n": 13500,
+      "r_N": 24,
+      "U": 141288,
+      "T": 87808,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 3327049824,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.43953512419147395,
+      "A_over_n_7_3": 0.766679489219319,
+      "min_m": 11774,
+      "max_m": 11774,
+      "side": 30,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 22,
+      "v2_norm2": 1,
+      "n": 13500,
+      "r_N": 24,
+      "U": 122472,
+      "T": 0,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 2499898464,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.3810001254882099,
+      "A_over_n_7_3": 0.5760721897381722,
+      "min_m": 10206,
+      "max_m": 10206,
+      "side": 30,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 66,
+      "v2_norm2": 1,
+      "n": 13500,
+      "r_N": 96,
+      "U": 416616,
+      "T": 0,
+      "bipartite": false,
+      "parity_weights": [
+        2
+      ],
+      "A": 7247258592,
+      "A_over_CS": "301969108/301334881",
+      "A_over_CS_float": 1.002104724809472,
+      "U_over_n_4_3": 1.2960574521555626,
+      "A_over_n_7_3": 1.6700454785719738,
+      "min_m": 8125,
+      "max_m": 9251,
+      "side": 30,
+      "encoding": "OUTSIDE verifier (norm2 not a perfect square)"
+    },
+    {
+      "norm2": 9,
+      "v2_norm2": 0,
+      "n": 1000,
+      "r_N": 30,
+      "U": 9012,
+      "T": 0,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "A": 10902624,
+      "A_over_CS": "567845/564001",
+      "A_over_CS_float": 1.0068155907524987,
+      "U_over_n_4_3": 0.9012000000000004,
+      "A_over_n_7_3": 1.090262399999999,
+      "min_m": 576,
+      "max_m": 700,
+      "side": 10,
+      "encoding": "inside verifier (norm2 = s^2)"
+    },
+    {
+      "norm2": 21,
+      "v2_norm2": 0,
+      "n": 1000,
+      "r_N": 48,
+      "U": 10368,
+      "T": 0,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "A": 8957952,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 1.0368000000000006,
+      "A_over_n_7_3": 0.8957951999999991,
+      "min_m": 432,
+      "max_m": 432,
+      "side": 10,
+      "encoding": "inside verifier (norm2 = s^2)"
+    },
+    {
+      "norm2": 9,
+      "v2_norm2": 0,
+      "n": 4096,
+      "r_N": 30,
+      "U": 45264,
+      "T": 0,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "A": 273899904,
+      "A_over_CS": "3566405/3556996",
+      "A_over_CS_float": 1.002645209609457,
+      "U_over_n_4_3": 0.6906738281250004,
+      "A_over_n_7_3": 1.0203566551208483,
+      "min_m": 2940,
+      "max_m": 3328,
+      "side": 16,
+      "encoding": "inside verifier (norm2 = s^2)"
+    },
+    {
+      "norm2": 21,
+      "v2_norm2": 0,
+      "n": 4096,
+      "r_N": 48,
+      "U": 60480,
+      "T": 0,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "A": 304819200,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.9228515625000007,
+      "A_over_n_7_3": 1.1355400085449203,
+      "min_m": 2520,
+      "max_m": 2520,
+      "side": 16,
+      "encoding": "inside verifier (norm2 = s^2)"
+    },
+    {
+      "norm2": 9,
+      "v2_norm2": 0,
+      "n": 10648,
+      "r_N": 30,
+      "U": 128388,
+      "T": 0,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "A": 2200838496,
+      "A_over_CS": "114627005/114468601",
+      "A_over_CS_float": 1.00138382052909,
+      "U_over_n_4_3": 0.5480670719213172,
+      "A_over_n_7_3": 0.882326672763326,
+      "min_m": 8400,
+      "max_m": 9196,
+      "side": 22,
+      "encoding": "inside verifier (norm2 = s^2)"
+    },
+    {
+      "norm2": 21,
+      "v2_norm2": 0,
+      "n": 10648,
+      "r_N": 48,
+      "U": 181440,
+      "T": 0,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "A": 2743372800,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.7745372583839908,
+      "A_over_n_7_3": 1.0998312684791431,
+      "min_m": 7560,
+      "max_m": 7560,
+      "side": 22,
+      "encoding": "inside verifier (norm2 = s^2)"
+    },
+    {
+      "norm2": 9,
+      "v2_norm2": 0,
+      "n": 27000,
+      "r_N": 30,
+      "U": 345732,
+      "T": 0,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "A": 15949156704,
+      "A_over_CS": "830685245/830073721",
+      "A_over_CS_float": 1.0007367104686355,
+      "U_over_n_4_3": 0.42682962962962995,
+      "A_over_n_7_3": 0.7292709969821662,
+      "min_m": 22736,
+      "max_m": 24300,
+      "side": 30,
+      "encoding": "inside verifier (norm2 = s^2)"
+    },
+    {
+      "norm2": 21,
+      "v2_norm2": 0,
+      "n": 27000,
+      "r_N": 48,
+      "U": 506688,
+      "T": 0,
+      "bipartite": true,
+      "parity_weights": [
+        1
+      ],
+      "A": 21394394112,
+      "A_over_CS": "1",
+      "A_over_CS_float": 1.0,
+      "U_over_n_4_3": 0.6255407407407412,
+      "A_over_n_7_3": 0.978253045816185,
+      "min_m": 21112,
+      "max_m": 21112,
+      "side": 30,
+      "encoding": "inside verifier (norm2 = s^2)"
+    }
+  ],
+  "spec_hash_unchanged": "f2e8d8a7639be601d376611e69ec4dcc9eba020765fbe33e5d2560a679c38895"
+}

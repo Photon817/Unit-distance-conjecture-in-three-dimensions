@@ -1,0 +1,416 @@
+{
+ "scope": "L1/L2 reverse-engineering of four non-rigorous arguments; falsification tests for the reverse-engineered lemmas, NOT L0 proofs",
+ "target": "U = O(n^{4/3} loglog n)",
+ "P1_continuum": {
+  "nonrigorous": "replace P by a mean-field density;量纲分析 gives U ~ n^{4/3}L",
+  "reverse_engineered_lemma": "max degree D = O(n^{1/3} L) (no hub)",
+  "boxes": [
+   {
+    "case": "box",
+    "B": 8,
+    "N": 59,
+    "n": 512,
+    "U": 1380,
+    "max_degree": 10,
+    "mean_degree": 5.390625,
+    "D_over_n13_ll": 0.6827945817617027,
+    "hub_share_D_over_U": 0.007246376811594203,
+    "ll": 1.830711656754555
+   },
+   {
+    "case": "box",
+    "B": 12,
+    "N": 131,
+    "n": 1728,
+    "U": 8100,
+    "max_degree": 17,
+    "mean_degree": 9.375,
+    "D_over_n13_ll": 0.7052136858862122,
+    "hub_share_D_over_U": 0.0020987654320987655,
+    "ll": 2.0088473820334354
+   },
+   {
+    "case": "box",
+    "B": 16,
+    "N": 251,
+    "n": 4096,
+    "U": 22980,
+    "max_degree": 23,
+    "mean_degree": 11.220703125,
+    "D_over_n13_ll": 0.6785801809083739,
+    "hub_share_D_over_U": 0.001000870322019147,
+    "ll": 2.118393729206336
+   },
+   {
+    "case": "box",
+    "B": 20,
+    "N": 395,
+    "n": 8000,
+    "U": 48000,
+    "max_degree": 24,
+    "mean_degree": 12.0,
+    "D_over_n13_ll": 0.5464976133963905,
+    "hub_share_D_over_U": 0.0005,
+    "ll": 2.1958009890330583
+   }
+  ],
+  "stars": [
+   {
+    "case": "star",
+    "N": 3,
+    "n": 9,
+    "U": 8,
+    "max_degree": 8,
+    "mean_degree": 1.7777777777777777,
+    "D_over_n13_ll": null,
+    "hub_share_D_over_U": 1.0,
+    "ll": null
+   },
+   {
+    "case": "star",
+    "N": 11,
+    "n": 25,
+    "U": 24,
+    "max_degree": 24,
+    "mean_degree": 1.92,
+    "D_over_n13_ll": 7.021093784540228,
+    "hub_share_D_over_U": 1.0,
+    "ll": 1.1690321758870559
+   },
+   {
+    "case": "star",
+    "N": 59,
+    "n": 73,
+    "U": 72,
+    "max_degree": 72,
+    "mean_degree": 1.9726027397260273,
+    "D_over_n13_ll": 11.828945969299909,
+    "hub_share_D_over_U": 1.0,
+    "ll": 1.4563938230443614
+   },
+   {
+    "case": "star",
+    "N": 123,
+    "n": 49,
+    "U": 48,
+    "max_degree": 48,
+    "mean_degree": 1.9591836734693877,
+    "D_over_n13_ll": 9.653002061037379,
+    "hub_share_D_over_U": 1.0,
+    "ll": 1.3588769911382217
+   },
+   {
+    "case": "star",
+    "N": 531,
+    "n": 217,
+    "U": 216,
+    "max_degree": 216,
+    "mean_degree": 1.9907834101382489,
+    "D_over_n13_ll": 21.361663524649654,
+    "hub_share_D_over_U": 1.0,
+    "ll": 1.6826692947241089
+   },
+   {
+    "case": "star",
+    "N": 1011,
+    "n": 289,
+    "U": 288,
+    "max_degree": 288,
+    "mean_degree": 1.9930795847750864,
+    "D_over_n13_ll": 25.113324241458816,
+    "hub_share_D_over_U": 1.0,
+    "ll": 1.734558705334726
+   }
+  ],
+  "splices": [
+   {
+    "case": "box_plus_star",
+    "B": 8,
+    "N": 59,
+    "M": 3,
+    "n": 521,
+    "U": 2760,
+    "cross_unit_edges": 0,
+    "max_degree": 12,
+    "box_degree_max": 12,
+    "star_hub_degree": 8,
+    "D_over_n13_ll": 0.8133687998337145,
+    "hub_share_D_over_U": 0.004347826086956522,
+    "ll": 1.833501047482092
+   },
+   {
+    "case": "box_plus_star",
+    "B": 8,
+    "N": 59,
+    "M": 11,
+    "n": 537,
+    "U": 4344,
+    "cross_unit_edges": 0,
+    "max_degree": 24,
+    "box_degree_max": 24,
+    "star_hub_degree": 24,
+    "D_over_n13_ll": 1.6061925454645607,
+    "hub_share_D_over_U": 0.0055248618784530384,
+    "ll": 1.8383246352427918
+   },
+   {
+    "case": "box_plus_star",
+    "B": 8,
+    "N": 59,
+    "M": 59,
+    "n": 585,
+    "U": 1452,
+    "cross_unit_edges": 0,
+    "max_degree": 72,
+    "box_degree_max": 10,
+    "star_hub_degree": 72,
+    "D_over_n13_ll": 4.6487995614697954,
+    "hub_share_D_over_U": 0.049586776859504134,
+    "ll": 1.8518524748175982
+   }
+  ]
+ },
+ "P2_lattice_stability": {
+  "nonrigorous": "a high-U set is well approximated by lattice pieces with o(U) cross edges",
+  "reverse_engineered_lemma": "lattice-piece split AND lattice-subset version solved",
+  "splices": [
+   {
+    "case": "box+star lattice pieces",
+    "B": 8,
+    "N": 59,
+    "M": 59,
+    "n_box": 512,
+    "n_star": 73,
+    "n": 585,
+    "U_box": 1380,
+    "U_star": 72,
+    "U_sum": 1452,
+    "convexity_ratio_sum_ni43Li_over_n43L": 0.8766639000492337,
+    "single_rank3_lattice_covers_all": true,
+    "lattice_subset_version_is_open": true
+   },
+   {
+    "case": "box+star lattice pieces",
+    "B": 12,
+    "N": 131,
+    "M": 123,
+    "n_box": 1728,
+    "n_star": 49,
+    "n": 1777,
+    "U_box": 8100,
+    "U_star": 48,
+    "U_sum": 8148,
+    "convexity_ratio_sum_ni43Li_over_n43L": 0.9672365233900491,
+    "single_rank3_lattice_covers_all": true,
+    "lattice_subset_version_is_open": true
+   },
+   {
+    "case": "box+star lattice pieces",
+    "B": 16,
+    "N": 251,
+    "M": 531,
+    "n_box": 4096,
+    "n_star": 217,
+    "n": 4313,
+    "U_box": 22980,
+    "U_star": 216,
+    "U_sum": 23196,
+    "convexity_ratio_sum_ni43Li_over_n43L": 0.9454771487710926,
+    "single_rank3_lattice_covers_all": true,
+    "lattice_subset_version_is_open": true
+   }
+  ]
+ },
+ "P3_subset_bootstrap": {
+  "nonrigorous": "if a counterexample exists, a dense subset shrinks to a smaller counterexample",
+  "reverse_engineered_lemma": "lambda(alpha n) >= lambda(n) for some alpha<1",
+  "cases": [
+   {
+    "B": 12,
+    "N": 131,
+    "alpha": 0.3,
+    "n": 1728,
+    "k": 518,
+    "U_full": 8100,
+    "U_sub": 738,
+    "U_sub_over_U": 0.09111111111111111,
+    "lambda_full": 0.1944523030936248,
+    "lambda_sub": 0.09680274326248034,
+    "lambda_sub_over_full": 0.49782255968381,
+    "predicted_alpha_2_3": 0.4481404746557165
+   },
+   {
+    "B": 12,
+    "N": 131,
+    "alpha": 0.5,
+    "n": 1728,
+    "k": 864,
+    "U_full": 8100,
+    "U_sub": 1931,
+    "U_sub_over_U": 0.23839506172839506,
+    "lambda_full": 0.1944523030936248,
+    "lambda_sub": 0.12277554316818412,
+    "lambda_sub_over_full": 0.6313915608861173,
+    "predicted_alpha_2_3": 0.6299605249474366
+   },
+   {
+    "B": 12,
+    "N": 131,
+    "alpha": 0.7,
+    "n": 1728,
+    "k": 1210,
+    "U_full": 8100,
+    "U_sub": 3925,
+    "U_sub_over_U": 0.4845679012345679,
+    "lambda_full": 0.1944523030936248,
+    "lambda_sub": 0.15532193565574143,
+    "lambda_sub_over_full": 0.7987662433648682,
+    "predicted_alpha_2_3": 0.7883735163105242
+   },
+   {
+    "B": 12,
+    "N": 131,
+    "alpha": 0.9,
+    "n": 1728,
+    "k": 1555,
+    "U_full": 8100,
+    "U_sub": 6529,
+    "U_sub_over_U": 0.8060493827160494,
+    "lambda_full": 0.1944523030936248,
+    "lambda_sub": 0.18169847187764118,
+    "lambda_sub_over_full": 0.9344115188502401,
+    "predicted_alpha_2_3": 0.9321697517861577
+   },
+   {
+    "B": 16,
+    "N": 251,
+    "alpha": 0.3,
+    "n": 4096,
+    "k": 1229,
+    "U_full": 22980,
+    "U_sub": 2068,
+    "U_sub_over_U": 0.08999129677980854,
+    "lambda_full": 0.16552492948873174,
+    "lambda_sub": 0.08006377644563367,
+    "lambda_sub_over_full": 0.4836961821577703,
+    "predicted_alpha_2_3": 0.4481404746557165
+   },
+   {
+    "B": 16,
+    "N": 251,
+    "alpha": 0.5,
+    "n": 4096,
+    "k": 2048,
+    "U_full": 22980,
+    "U_sub": 5734,
+    "U_sub_over_U": 0.2495213228894691,
+    "lambda_full": 0.16552492948873174,
+    "lambda_sub": 0.10853240090197196,
+    "lambda_sub_over_full": 0.655686132821222,
+    "predicted_alpha_2_3": 0.6299605249474366
+   },
+   {
+    "B": 16,
+    "N": 251,
+    "alpha": 0.7,
+    "n": 4096,
+    "k": 2867,
+    "U_full": 22980,
+    "U_sub": 10966,
+    "U_sub_over_U": 0.4771975630983464,
+    "lambda_full": 0.16552492948873174,
+    "lambda_sub": 0.1297834195456469,
+    "lambda_sub_over_full": 0.7840717404110541,
+    "predicted_alpha_2_3": 0.7883735163105242
+   },
+   {
+    "B": 16,
+    "N": 251,
+    "alpha": 0.9,
+    "n": 4096,
+    "k": 3686,
+    "U_full": 22980,
+    "U_sub": 18339,
+    "U_sub_over_U": 0.798041775456919,
+    "lambda_full": 0.16552492948873174,
+    "lambda_sub": 0.15296283701812172,
+    "lambda_sub_over_full": 0.9241075497847278,
+    "predicted_alpha_2_3": 0.9321697517861577
+   }
+  ]
+ },
+ "P4_multiplicative": {
+  "nonrigorous": "Chowla r3 ~ sqrt(N) loglog N makes loglog multiplicative in U",
+  "reverse_engineered_lemma": "loglog composes multiplicatively under disjoint union",
+  "cases": [
+   {
+    "B": 8,
+    "N": 59,
+    "M": 59,
+    "r3_M": 72,
+    "r3_M_over_sqrtM": 9.37360159061932,
+    "lambda_box": 0.184034477115459,
+    "lambda_star": 0.1620403557438344,
+    "lambda_union": 0.16025776266035482,
+    "union_le_max_of_parts": true,
+    "U_additive": true,
+    "loglog_not_multiplicative": true
+   },
+   {
+    "B": 12,
+    "N": 131,
+    "M": 123,
+    "r3_M": 48,
+    "r3_M_over_sqrtM": 4.328014246403675,
+    "lambda_box": 0.1944523030936248,
+    "lambda_star": 0.19700004206198737,
+    "lambda_union": 0.18809569998908712,
+    "union_le_max_of_parts": true,
+    "U_additive": true,
+    "loglog_not_multiplicative": true
+   },
+   {
+    "B": 16,
+    "N": 251,
+    "M": 531,
+    "r3_M": 216,
+    "r3_M_over_sqrtM": 9.373601590619318,
+    "lambda_box": 0.16552492948873174,
+    "lambda_star": 0.09844084573571273,
+    "lambda_union": 0.15551318637979686,
+    "union_le_max_of_parts": true,
+    "U_additive": true,
+    "loglog_not_multiplicative": true
+   }
+  ]
+ },
+ "verdicts": {
+  "P1": {
+   "naive_max_degree_falsified_by_pure_star": true,
+   "star_D_over_n13_ll_range": [
+    7.021093784540228,
+    25.113324241458816
+   ],
+   "box_D_over_n13_ll_range": [
+    0.5464976133963905,
+    0.7052136858862122
+   ],
+   "splice_hub_degree_bounded_globally": true,
+   "splice_D_over_n13_ll_max": 4.6487995614697954,
+   "subtlety": "pure star hub violates D=O(n^{1/3}L) but has U=Theta(n); spliced into a big box the hub becomes a low-order term and D/n^{1/3}L drops below 10 -- so the hub refutes the LEMMA as a sufficient condition, not the conjecture"
+  },
+  "P2": {
+   "convexity_holds": true,
+   "hidden_circularity": "each lattice-subset piece is itself the open lattice unit-distance problem",
+   "verdict": "valid reduction but CIRCULAR, not a proof"
+  },
+  "P3": {
+   "all_lambda_shrink": true,
+   "lemma_falsified": true
+  },
+  "P4": {
+   "union_never_exceeds_max": true,
+   "lemma_falsified": true
+  }
+ }
+}

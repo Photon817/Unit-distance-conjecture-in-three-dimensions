@@ -1,0 +1,141 @@
+{
+ "scope": "WP2-like box B=20 N=43; random subsets and spatial clusters",
+ "B": 20,
+ "N": 43,
+ "n": 8000,
+ "U": 52020,
+ "U_over_n43ll": 0.14806669712958465,
+ "subsets": [
+  {
+   "alpha": 1.0,
+   "U": 52020.0,
+   "ratio": 1.0,
+   "pred_alpha2": 1.0,
+   "pred_alpha43": 1.0,
+   "ratio_over_alpha2": 1.0,
+   "ratio_over_alpha43": 1.0,
+   "const_ratio": 1.0
+  },
+  {
+   "alpha": 0.9,
+   "U": 42146.875,
+   "ratio": 0.8102052095347944,
+   "pred_alpha2": 0.81,
+   "pred_alpha43": 0.8689404461450668,
+   "ratio_over_alpha2": 1.0002533451046842,
+   "ratio_over_alpha43": 0.9324059124295075,
+   "const_ratio": 0.9374404848348662
+  },
+  {
+   "alpha": 0.8,
+   "U": 33394.65,
+   "ratio": 0.6419579008073818,
+   "pred_alpha2": 0.6400000000000001,
+   "pred_alpha43": 0.7426542133780447,
+   "ratio_over_alpha2": 1.0030592200115338,
+   "ratio_over_alpha43": 0.8644102318996689,
+   "const_ratio": 0.8744225967418823
+  },
+  {
+   "alpha": 0.7,
+   "U": 25605.375,
+   "ratio": 0.4922217416378316,
+   "pred_alpha2": 0.48999999999999994,
+   "pred_alpha43": 0.6215328012198205,
+   "ratio_over_alpha2": 1.0045341666078198,
+   "ratio_over_alpha43": 0.7919481331826689,
+   "const_ratio": 0.8068280423171056
+  },
+  {
+   "alpha": 0.6,
+   "U": 18662.725,
+   "ratio": 0.3587605728565936,
+   "pred_alpha2": 0.36,
+   "pred_alpha43": 0.5060595991810496,
+   "ratio_over_alpha2": 0.9965571468238711,
+   "ratio_over_alpha43": 0.7089294886159094,
+   "const_ratio": 0.7283398992976741
+  },
+  {
+   "alpha": 0.5,
+   "U": 12948.6,
+   "ratio": 0.24891580161476357,
+   "pred_alpha2": 0.25,
+   "pred_alpha43": 0.3968502629920499,
+   "ratio_over_alpha2": 0.9956632064590543,
+   "ratio_over_alpha43": 0.6272285162117938,
+   "const_ratio": 0.6510253044037686
+  },
+  {
+   "alpha": 0.4,
+   "U": 8395.675,
+   "ratio": 0.16139321414840443,
+   "pred_alpha2": 0.16000000000000003,
+   "pred_alpha43": 0.294722519891231,
+   "ratio_over_alpha2": 1.0087075884275276,
+   "ratio_over_alpha43": 0.547610729604129,
+   "const_ratio": 0.5758099413345822
+  },
+  {
+   "alpha": 0.3,
+   "U": 4664.875,
+   "ratio": 0.08967464436755095,
+   "pred_alpha2": 0.09,
+   "pred_alpha43": 0.20082988502465088,
+   "ratio_over_alpha2": 0.9963849374172328,
+   "ratio_over_alpha43": 0.446520418793965,
+   "const_ratio": 0.4778187139517975
+  },
+  {
+   "alpha": 0.2,
+   "U": 2082.325,
+   "ratio": 0.04002931564782775,
+   "pred_alpha2": 0.04000000000000001,
+   "pred_alpha43": 0.11696070952851466,
+   "ratio_over_alpha2": 1.0007328911956936,
+   "ratio_over_alpha43": 0.3422458345985729,
+   "const_ratio": 0.37603955606758094
+  },
+  {
+   "alpha": 0.1,
+   "U": 512.575,
+   "ratio": 0.009853421760861208,
+   "pred_alpha2": 0.010000000000000002,
+   "pred_alpha43": 0.0464158883361278,
+   "ratio_over_alpha2": 0.9853421760861206,
+   "ratio_over_alpha43": 0.2122855365711443,
+   "const_ratio": 0.2453599310130031
+  }
+ ],
+ "clusters": [
+  {
+   "K": 1,
+   "U_intra": 52020,
+   "ratio": 1.0,
+   "K_pred": 1.0,
+   "ratio_over_Kpred": 1.0
+  },
+  {
+   "K": 8,
+   "U_intra": 23520,
+   "ratio": 0.45213379469434833,
+   "K_pred": 0.5,
+   "ratio_over_Kpred": 0.9042675893886967
+  },
+  {
+   "K": 27,
+   "U_intra": 7260,
+   "ratio": 0.1395617070357555,
+   "K_pred": 0.33333333333333337,
+   "ratio_over_Kpred": 0.4186851211072664
+  },
+  {
+   "K": 64,
+   "U_intra": 0,
+   "ratio": 0.0,
+   "K_pred": 0.25,
+   "ratio_over_Kpred": 0.0
+  }
+ ],
+ "isolated_junk": "adding eta*n far-away points leaves U unchanged, so cardinality-based |R|=o(n) is the wrong stability criterion"
+}

@@ -1,0 +1,897 @@
+{
+  "status": "PASS",
+  "created_at": "2026-11-26T12:29:58.973408+08:00",
+  "verifier": "independent O(n^2) exact pass + histogram moment identity",
+  "counts": {
+    "total": 127,
+    "verified": 24,
+    "mismatch": 0,
+    "unverified_float": 103,
+    "unrebuildable": 0
+  },
+  "max_verified_ratio": "cubic_B18_N101",
+  "rows": [
+    {
+      "name": "planes_k2_m8",
+      "family": "multi_layer_planes",
+      "n": 128,
+      "unit2": 4,
+      "reported_U": 288,
+      "verified_U": 288,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "planes_k2_m12",
+      "family": "multi_layer_planes",
+      "n": 288,
+      "unit2": 4,
+      "reported_U": 672,
+      "verified_U": 672,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "planes_k2_m16",
+      "family": "multi_layer_planes",
+      "n": 512,
+      "unit2": 4,
+      "reported_U": 1216,
+      "verified_U": 1216,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "planes_k3_m8",
+      "family": "multi_layer_planes",
+      "n": 192,
+      "unit2": 4,
+      "reported_U": 464,
+      "verified_U": 464,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "planes_k3_m12",
+      "family": "multi_layer_planes",
+      "n": 432,
+      "unit2": 4,
+      "reported_U": 1080,
+      "verified_U": 1080,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "planes_k3_m16",
+      "family": "multi_layer_planes",
+      "n": 768,
+      "unit2": 4,
+      "reported_U": 1952,
+      "verified_U": 1952,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "planes_k4_m8",
+      "family": "multi_layer_planes",
+      "n": 256,
+      "unit2": 4,
+      "reported_U": 640,
+      "verified_U": 640,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "planes_k4_m12",
+      "family": "multi_layer_planes",
+      "n": 576,
+      "unit2": 4,
+      "reported_U": 1488,
+      "verified_U": 1488,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "planes_k4_m16",
+      "family": "multi_layer_planes",
+      "n": 1024,
+      "unit2": 4,
+      "reported_U": 2688,
+      "verified_U": 2688,
+      "status": "VERIFIED",
+      "distinct_directions": 3,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "orth_circles_m12",
+      "family": "orthogonal_circles_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "orth_circles_m24",
+      "family": "orthogonal_circles_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "orth_circles_m48",
+      "family": "orthogonal_circles_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cubic_B10_N2",
+      "family": "cubic_control",
+      "n": 1000,
+      "unit2": 2,
+      "reported_U": 4860,
+      "verified_U": 4860,
+      "status": "VERIFIED",
+      "distinct_directions": 6,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B10_N6",
+      "family": "cubic_control",
+      "n": 1000,
+      "unit2": 6,
+      "reported_U": 7776,
+      "verified_U": 7776,
+      "status": "VERIFIED",
+      "distinct_directions": 12,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B10_N26",
+      "family": "cubic_control",
+      "n": 1000,
+      "unit2": 26,
+      "reported_U": 14472,
+      "verified_U": 14472,
+      "status": "VERIFIED",
+      "distinct_directions": 36,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B10_N66",
+      "family": "cubic_control",
+      "n": 1000,
+      "unit2": 66,
+      "reported_U": 7632,
+      "verified_U": 7632,
+      "status": "VERIFIED",
+      "distinct_directions": 48,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B10_N101",
+      "family": "cubic_control",
+      "n": 1000,
+      "unit2": 101,
+      "reported_U": 4608,
+      "verified_U": 4608,
+      "status": "VERIFIED",
+      "distinct_directions": 72,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B14_N2",
+      "family": "cubic_control",
+      "n": 2744,
+      "unit2": 2,
+      "reported_U": 14196,
+      "verified_U": 14196,
+      "status": "VERIFIED",
+      "distinct_directions": 6,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B14_N6",
+      "family": "cubic_control",
+      "n": 2744,
+      "unit2": 6,
+      "reported_U": 24336,
+      "verified_U": 24336,
+      "status": "VERIFIED",
+      "distinct_directions": 12,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B14_N26",
+      "family": "cubic_control",
+      "n": 2744,
+      "unit2": 26,
+      "reported_U": 53976,
+      "verified_U": 53976,
+      "status": "VERIFIED",
+      "distinct_directions": 36,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B14_N66",
+      "family": "cubic_control",
+      "n": 2744,
+      "unit2": 66,
+      "reported_U": 43728,
+      "verified_U": 43728,
+      "status": "VERIFIED",
+      "distinct_directions": 48,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B14_N101",
+      "family": "cubic_control",
+      "n": 2744,
+      "unit2": 101,
+      "reported_U": 51552,
+      "verified_U": 51552,
+      "status": "VERIFIED",
+      "distinct_directions": 84,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B18_N2",
+      "family": "cubic_control",
+      "n": 5832,
+      "unit2": 2,
+      "reported_U": 31212,
+      "verified_U": 31212,
+      "status": "VERIFIED",
+      "distinct_directions": 6,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B18_N6",
+      "family": "cubic_control",
+      "n": 5832,
+      "unit2": 6,
+      "reported_U": 55488,
+      "verified_U": 55488,
+      "status": "VERIFIED",
+      "distinct_directions": 12,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B18_N26",
+      "family": "cubic_control",
+      "n": 5832,
+      "unit2": 26,
+      "reported_U": 133416,
+      "verified_U": 133416,
+      "status": "VERIFIED",
+      "distinct_directions": 36,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B18_N66",
+      "family": "cubic_control",
+      "n": 5832,
+      "unit2": 66,
+      "reported_U": 125904,
+      "verified_U": 125904,
+      "status": "VERIFIED",
+      "distinct_directions": 48,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cubic_B18_N101",
+      "family": "cubic_control",
+      "n": 5832,
+      "unit2": 101,
+      "reported_U": 171072,
+      "verified_U": 171072,
+      "status": "VERIFIED",
+      "distinct_directions": 84,
+      "moment_identity_ok": true
+    },
+    {
+      "name": "cycle16_seed0",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed1",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed2",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed3",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed4",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed5",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed6",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed7",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed8",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed9",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed10",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed11",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed12",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed13",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed14",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed15",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed16",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed17",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed18",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed19",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed20",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed21",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed22",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed23",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed24",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed25",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed26",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed27",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed28",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed29",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed30",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed31",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed32",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed33",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed34",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed35",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed36",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed37",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed38",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed39",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed40",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed41",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed42",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed43",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed44",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed45",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed46",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed47",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed48",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed49",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed50",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed51",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed52",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed53",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed54",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed55",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed56",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed57",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed58",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed59",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed60",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed61",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed62",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed63",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed64",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed65",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed66",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed67",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed68",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed69",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed70",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed71",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed72",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed73",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed74",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed75",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed76",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed77",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed78",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed79",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed80",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed81",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed82",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed83",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed84",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed85",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed86",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed87",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed88",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed89",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed90",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed91",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed92",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed93",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed94",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed95",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed96",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed97",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed98",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    },
+    {
+      "name": "cycle16_seed99",
+      "family": "cycle_embedding_float",
+      "status": "UNVERIFIED_FLOAT_DIAGNOSTIC",
+      "reason": "float coordinates; no exact certificate"
+    }
+  ]
+}
