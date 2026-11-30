@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-30",
+  "scope": "finite checks, not a proof of restricted-family L-value hypotheses",
+  "29_fixed_shift_counterexample": {
+    "box_sides": [
+      4,
+      0.5,
+      0.5
+    ],
+    "volume": 1,
+    "shift": [
+      2,
+      0,
+      0
+    ],
+    "box_overlap_exact": "1/2",
+    "ball_diameter": 1.2407009817988002,
+    "ball_overlap_exact": 0
+  },
+  "38_even_class_identity": {
+    "cases": 33,
+    "all_pass": true,
+    "independent_signed_triple_enumeration": true
+  },
+  "38_finite_CRT": {
+    "a": 2047,
+    "modulus": 2310,
+    "odd_primes": [
+      3,
+      5,
+      7,
+      11
+    ],
+    "samples": [
+      {
+        "m": 2047,
+        "N": 4094,
+        "all_split": true,
+        "r3": 1152
+      },
+      {
+        "m": 4357,
+        "N": 8714,
+        "all_split": true,
+        "r3": 1896
+      },
+      {
+        "m": 6667,
+        "N": 13334,
+        "all_split": true,
+        "r3": 2352
+      }
+    ],
+    "analytic_sequence_proved": false
+  },
+  "local_2_factors": {
+    "odd_chi2": -1,
+    "odd_product_ratio": "1/3",
+    "even_chi2": 0,
+    "even_product_ratio": "1/2",
+    "warning": "Truncated Euler-product ratios are not global limsup constants."
+  },
+  "conditional_coefficients": {
+    "t": 0.7320508075688772,
+    "kappa_reference": 6.8031955038665854,
+    "ball_a_eq_1": 1.4690088931161005,
+    "fcc_a_eq_1": 1.850835226919743,
+    "unconditional_claim": false
+  },
+  "39_double_cap_area": [
+    {
+      "theta": 0,
+      "double_cap_probability": 0.0
+    },
+    {
+      "theta": 0.1,
+      "double_cap_probability": 0.0049958347219741794
+    },
+    {
+      "theta": 0.5,
+      "double_cap_probability": 0.12241743810962724
+    },
+    {
+      "theta": 1,
+      "double_cap_probability": 0.45969769413186023
+    },
+    {
+      "theta": 1.5707963267948966,
+      "double_cap_probability": 0.9999999999999999
+    }
+  ],
+  "small_boxes": {
+    "checks": 165,
+    "all_pass": true
+  },
+  "39_cross_vs_total": [
+    {
+      "B": 8,
+      "M": 2,
+      "k": 2,
+      "U_total": 196,
+      "U_cross": 196,
+      "U_same_layer": 0
+    },
+    {
+      "B": 7,
+      "M": 1,
+      "k": 7,
+      "U_total": 184,
+      "U_cross": 168,
+      "U_same_layer": 16
+    },
+    {
+      "B": 20,
+      "M": 65,
+      "k": 50,
+      "U_total": 3488,
+      "U_cross": 3488,
+      "U_same_layer": 0
+    }
+  ],
+  "same_layer_Pell_examples": [
+    {
+      "B": 7,
+      "a": 5,
+      "squared_distance": 50
+    },
+    {
+      "B": 41,
+      "a": 29,
+      "squared_distance": 1682
+    },
+    {
+      "B": 239,
+      "a": 169,
+      "squared_distance": 57122
+    }
+  ],
+  "finite_fcc_not_exact_half": {
+    "R": 3,
+    "N": 2,
+    "n_Z": 123,
+    "n_D": 55,
+    "U_Z": 480,
+    "U_D": 216
+  },
+  "fcc_parity_checks": {
+    "N_min": 1,
+    "N_max": 34,
+    "all_pass": true
+  },
+  "ledger": {
+    "rows": 94,
+    "unique_ids": 94,
+    "well_formed": true
+  },
+  "original_sha256": {
+    "29_形状搜索_球优于盒.md": "ca8950556911f89cfea3f77b9148dc4d264ab7db27478d6a9f5c63152818005d",
+    "38_反哺下界常数_1点85可报性.md": "6c390a2a43557747f88e49dcc4458807ecbd30a30ff8dda4bed5bfef7a83c273",
+    "39_主线A_球面自相关.md": "f309bf62a901a7edf1b0dc013fc541d8ed7816a932b305ef447028dfa4fd14c0"
+  }
+}

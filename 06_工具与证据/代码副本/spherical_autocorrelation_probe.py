@@ -6,16 +6,16 @@ For a finite P subset R^3, let r(v) be the number of unordered unit edges with
 
     nu_P = sum_{|v|=1} r(v) delta_v.
 
-This probe computes, exactly on integer configurations:
+This probe computes the following diagnostics on integer configurations:
 
   * U, D, Q=sum r(v)^2, D_eff=U^2/Q and max r(v);
-  * a reproducible LOWER BOUND for the largest cap mass at several theta;
+  * cap mass candidates from a finite search with floating-point tolerance;
   * the ratio to the critical cap-estimate proxy n + n^(3/2) theta^3.
 
 The cap search uses data centres, coordinate poles, a weighted centroid and a
-Fibonacci mesh.  It is not a certified global maximisation.  The cap estimate
-itself is OPEN.  A ratio above one is not a counterexample to the n^(1+o(1))
-term; it is a finite-scale diagnostic.  Exact box, star, two-plane and random
+Fibonacci mesh. It is a finite-scale diagnostic. Doc 41 refutes the critical
+maximal-cap estimate via a separate planar lift. This probe counts only
+cross-layer edges in its two-plane rows. Exact box, star, two-plane and random
 controls are checked against independent pairwise enumeration.
 """
 
@@ -289,10 +289,10 @@ def main():
 
     payload = {
         "scope": "L1/L2 exact integer diagnostics; not an L0 upper bound",
-        "critical_cap_estimate": "OPEN epsilon-form: for every eps>0, max_cap <= C_eps*(n^(1+eps) + n^(3/2)*theta^3)",
-        "literal_linear_cap_estimate": "REFUTED: two-plane family has cap/(n+n^(3/2)*theta^3) -> r_2(M)/4 at theta=n^(-1/6)",
-        "conditional_exponent": "cap averaging + theta=n^(-1/6) gives U<=n^(4/3+eps)",
-        "two_plane_asymptotic": "k=B, fixed M: n=2B^2, U/n->r_2(M)/2, containing angle<=sqrt(M)/B; r_2(1105)=32, r_2(32045)=64",
+        "critical_cap_estimate": "REFUTED (doc 41): planar two-layer lift and Sawin lower bound violate the epsilon-form at theta=n^(-1/6)",
+        "literal_linear_cap_estimate": "REFUTED: two-plane family has cross-layer cap contribution/(n+n^(3/2)*theta^3) -> r_2(M)/4 at theta=n^(-1/6)",
+        "conditional_exponent": "cap averaging gives the exponent 4/3+eps under the maximal-cap hypothesis, now refuted",
+        "two_plane_asymptotic": "k=B, fixed M: n=2B^2, U_cross/n->r_2(M)/2, containing angle<=sqrt(M)/B; r_2(1105)=32, r_2(32045)=64",
         "small_box_check": {"B": 4, "N": 3, "U": brute_u, "ok": True},
         "small_box_checks": small_checks,
         "two_plane_check": {"B": 8, "M": 2, "k": 2, "N": 6, "U": plane_u, "ok": True},
